@@ -2,10 +2,10 @@
 // Tar bort interna fält (attKontrolleraForePublicering) så att de aldrig når besökare.
 import { readFileSync, writeFileSync } from "node:fs";
 
-const guide = JSON.parse(readFileSync(new URL("../data/appguiden.json", import.meta.url), "utf8"));
-for (const app of guide.appar) {
-  delete app.granskning.attKontrolleraForePublicering;
-}
+const guide = JSON.parse(
+  readFileSync(new URL("../data/appguiden.json", import.meta.url), "utf8"),
+  (key, value) => key === "attKontrolleraForePublicering" ? undefined : value,
+);
 const out = `// GENERERAD FIL – ändra data/appguiden.json och kör: bun scripts/build-data.mjs
 import type { Appguide } from "./types";
 

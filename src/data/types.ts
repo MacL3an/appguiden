@@ -38,7 +38,36 @@ export type App = {
     sammanfattning: string;
     gorSaHar: string[];
     dettaKvarstar: string;
+    lasNerAppen: string;
   };
+  kallor: { titel: string; url: string }[];
+  granskning: { status: string; senastKontrollerad: string };
+};
+
+export type GuideAvsnitt = { rubrik: string; steg: string[]; tips?: string };
+export type TelefonPlattform = {
+  titel: string;
+  version: string;
+  avsnitt: GuideAvsnitt[];
+  begransningar: string;
+};
+export type Telefonguide = {
+  titel: string;
+  slug: string;
+  ingress: string;
+  viktigast: string[];
+  iphone: TelefonPlattform;
+  android: TelefonPlattform;
+  dns: {
+    titel: string;
+    webbplats: string;
+    vadArDet: string;
+    viktigtAttVeta: string;
+    pris: string;
+    avsnitt: GuideAvsnitt[];
+    omNagotInteFungerar: string;
+  };
+  prataMedBarnet: string;
   kallor: { titel: string; url: string }[];
   granskning: { status: string; senastKontrollerad: string };
 };
@@ -56,4 +85,5 @@ export type Appguide = {
     omBetygen: string;
   };
   appar: App[];
+  telefonguide: Telefonguide;
 };

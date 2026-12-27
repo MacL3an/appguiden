@@ -17,7 +17,7 @@ export function SiteHeader() {
           </span>
           <span className="truncate">{guide.webbplats.arbetsnamn}</span>
         </Link>
-        <nav aria-label="Huvudmeny" className="flex gap-1 text-sm font-medium">
+        <nav aria-label="Huvudmeny" className="flex flex-wrap gap-1 text-sm font-medium">
           <Link
             to="/"
             activeOptions={{ exact: true }}
@@ -30,6 +30,12 @@ export function SiteHeader() {
             className="rounded-full px-3 py-1.5 text-muted-foreground hover:bg-accent hover:text-accent-foreground data-[status=active]:bg-secondary data-[status=active]:text-secondary-foreground"
           >
             Så graderar vi
+          </Link>
+          <Link
+            to="/las-ner-telefonen"
+            className="rounded-full px-3 py-1.5 text-muted-foreground hover:bg-accent hover:text-accent-foreground data-[status=active]:bg-secondary data-[status=active]:text-secondary-foreground"
+          >
+            {guide.telefonguide.titel}
           </Link>
         </nav>
       </div>

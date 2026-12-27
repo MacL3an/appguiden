@@ -137,6 +137,13 @@ function AppSida() {
         </ol>
       </Sektion>
 
+      <Sektion rubrik="Lås ner appen">
+        <p className="whitespace-pre-line leading-relaxed">{app.detaljer.lasNerAppen}</p>
+        <Link to="/las-ner-telefonen" className="mt-4 inline-block font-medium text-primary underline underline-offset-4">
+          {guide.telefonguide.titel}
+        </Link>
+      </Sektion>
+
       <Sektion rubrik="Detta kvarstår">
         <p className="rounded-2xl bg-muted p-5 leading-relaxed">{app.detaljer.dettaKvarstar}</p>
       </Sektion>

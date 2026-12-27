@@ -10,12 +10,18 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as LasNerTelefonenRouteImport } from './routes/las-ner-telefonen'
 import { Route as SaGraderarViRouteImport } from './routes/sa-graderar-vi'
 import { Route as AppAppIdRouteImport } from './routes/app.$appId'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LasNerTelefonenRoute = LasNerTelefonenRouteImport.update({
+  id: '/las-ner-telefonen',
+  path: '/las-ner-telefonen',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SaGraderarViRoute = SaGraderarViRouteImport.update({
@@ -31,30 +37,35 @@ const AppAppIdRoute = AppAppIdRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/las-ner-telefonen': typeof LasNerTelefonenRoute
   '/sa-graderar-vi': typeof SaGraderarViRoute
   '/app/$appId': typeof AppAppIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/las-ner-telefonen': typeof LasNerTelefonenRoute
   '/sa-graderar-vi': typeof SaGraderarViRoute
   '/app/$appId': typeof AppAppIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/las-ner-telefonen': typeof LasNerTelefonenRoute
   '/sa-graderar-vi': typeof SaGraderarViRoute
   '/app/$appId': typeof AppAppIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/sa-graderar-vi' | '/app/$appId'
+  fullPaths: '/' | '/las-ner-telefonen' | '/sa-graderar-vi' | '/app/$appId'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/sa-graderar-vi' | '/app/$appId'
-  id: '__root__' | '/' | '/sa-graderar-vi' | '/app/$appId'
+  to: '/' | '/las-ner-telefonen' | '/sa-graderar-vi' | '/app/$appId'
+  id:
+    '__root__' | '/' | '/las-ner-telefonen' | '/sa-graderar-vi' | '/app/$appId'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  LasNerTelefonenRoute: typeof LasNerTelefonenRoute
   SaGraderarViRoute: typeof SaGraderarViRoute
   AppAppIdRoute: typeof AppAppIdRoute
 }
@@ -66,6 +77,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/las-ner-telefonen': {
+      id: '/las-ner-telefonen'
+      path: '/las-ner-telefonen'
+      fullPath: '/las-ner-telefonen'
+      preLoaderRoute: typeof LasNerTelefonenRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/sa-graderar-vi': {
@@ -87,6 +105,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  LasNerTelefonenRoute: LasNerTelefonenRoute,
   SaGraderarViRoute: SaGraderarViRoute,
   AppAppIdRoute: AppAppIdRoute,
 }
