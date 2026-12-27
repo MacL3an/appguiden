@@ -9,7 +9,6 @@ import {
   filtreraAppar,
   getNiva,
   guide,
-  kanBli,
 } from "@/lib/guide";
 
 export const Route = createFileRoute("/")({
@@ -135,7 +134,6 @@ function Index() {
 function AppRad({ app }: { app: App }) {
   const installerad = getNiva(app.betyg.somInstallerad.niva);
   const basta = getNiva(app.betyg.medBastaInstallningar.niva);
-  const battre = kanBli(app);
   return (
     <tr className="border-b border-border align-top transition-colors last:border-b-0 hover:bg-muted/40">
       <th scope="row" className="px-5 py-5 font-normal">
@@ -152,7 +150,7 @@ function AppRad({ app }: { app: App }) {
       </th>
       <td className="px-5 py-5 leading-relaxed text-muted-foreground">{app.kortBeskrivning}</td>
       <td className="px-5 py-5"><LevelBadge niva={installerad} size="sm" /></td>
-      <td className="px-5 py-5"><LevelBadge niva={basta} prefix={battre ? "Kan bli" : undefined} size="sm" outline /></td>
+      <td className="px-5 py-5"><LevelBadge niva={basta} size="sm" outline /></td>
     </tr>
   );
 }
