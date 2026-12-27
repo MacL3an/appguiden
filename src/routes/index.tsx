@@ -140,9 +140,10 @@ function AppRad({ app }: { app: App }) {
         <Link
           to="/app/$appId"
           params={{ appId: app.id }}
-          className="text-base font-semibold text-primary underline underline-offset-4 focus-visible:ring-3 focus-visible:ring-ring focus-visible:outline-hidden"
+          className="flex items-center gap-2 text-base font-semibold text-primary underline underline-offset-4 focus-visible:ring-3 focus-visible:ring-ring focus-visible:outline-hidden"
         >
-          {app.namn}
+          {app.logga ? <img src={app.logga} alt="" width={32} height={32} loading="lazy" className="size-8 shrink-0 rounded-lg object-contain" /> : null}
+          <span>{app.namn}</span>
         </Link>
         <p className="mt-1 text-xs text-muted-foreground">{app.kategori}</p>
         <p className="mt-2 text-xs text-muted-foreground">Åldersgräns: {app.aldersgrans}</p>

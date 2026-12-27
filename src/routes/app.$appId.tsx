@@ -66,7 +66,10 @@ function AppSida() {
         <p className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
           {app.kategori}
         </p>
-        <h1 className="mt-1 text-3xl font-semibold sm:text-4xl">{app.namn}</h1>
+        <div className="mt-2 flex items-center gap-4">
+          {app.logga ? <img src={app.logga} alt="" width={64} height={64} className="size-16 shrink-0 rounded-xl object-contain" /> : null}
+          <h1 className="text-3xl font-semibold sm:text-4xl">{app.namn}</h1>
+        </div>
         <p className="mt-3 text-lg leading-relaxed text-muted-foreground">{app.kortBeskrivning}</p>
         <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
           <p>

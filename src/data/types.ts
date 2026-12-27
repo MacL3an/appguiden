@@ -23,6 +23,7 @@ export type Niva = {
 
 export type App = {
   id: string;
+  logga?: string;
   namn: string;
   kategori: string;
   aldersgrans: string;

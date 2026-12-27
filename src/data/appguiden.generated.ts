@@ -197,7 +197,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/5175629b-4160-4fe0-ab9d-da8409b29547/tiktok.png"
     },
     {
       "id": "instagram",
@@ -269,7 +270,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/2a761682-3d10-4fc7-a492-dc0afb05ba61/instagram.png"
     },
     {
       "id": "snapchat",
@@ -342,7 +344,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/98d50ec6-b942-424d-aad8-5a9f16085f02/snapchat.png"
     },
     {
       "id": "youtube",
@@ -423,7 +426,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/dfd5d754-f310-4d06-b928-c00f3383bd49/youtube.png"
     },
     {
       "id": "youtube-kids",
@@ -486,7 +490,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/229504ff-5310-4691-ada2-7b4e869d99a0/youtube-kids.png"
     },
     {
       "id": "webblasare",
@@ -554,7 +559,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/009041d9-9000-49a8-88af-08b5ba901425/webblasare.png"
     },
     {
       "id": "discord",
@@ -617,7 +623,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/d5552f31-5f32-4a69-bfd1-ae66ed810a3a/discord.png"
     },
     {
       "id": "roblox",
@@ -685,7 +692,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/378c09e6-362d-4398-8dc9-650ba7b6f2ed/roblox.png"
     },
     {
       "id": "fortnite",
@@ -752,7 +760,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/a5950a01-3b1d-4c52-af90-cd891179b857/fortnite.png"
     },
     {
       "id": "brawl-stars",
@@ -819,7 +828,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/65a25d68-a282-4d05-97e8-b85d2041e1cc/brawl-stars.png"
     },
     {
       "id": "whatsapp",
@@ -891,7 +901,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/276a9843-3c39-4672-ad53-5150d4f25577/whatsapp.svg"
     },
     {
       "id": "chatgpt",
@@ -959,7 +970,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/87e722ec-8773-46f2-96bf-e5fed184d079/chatgpt.png"
     },
     {
       "id": "duolingo",
@@ -1014,7 +1026,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/9847e251-fd9d-4024-a0d2-99bd5f6ca969/duolingo.png"
     },
     {
       "id": "minecraft",
@@ -1086,7 +1099,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/be10a676-b0bf-4fa6-9686-55fcc5365177/minecraft.png"
     },
     {
       "id": "spotify",
@@ -1148,7 +1162,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/89b09fe3-76cf-4acf-bacd-0145c25b2fa4/spotify.png"
     },
     {
       "id": "signal",
@@ -1215,7 +1230,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/72f258f2-be08-48d7-ae83-9ae61ceffc8e/signal.png"
     },
     {
       "id": "svt-barn",
@@ -1272,7 +1288,8 @@ export const guide: Appguide = {
       "granskning": {
         "status": "kallkontrollerad",
         "senastKontrollerad": "2026-12-27"
-      }
+      },
+      "logga": "/__l5e/assets-v1/d01b43cf-80bd-420c-a05d-645e929e94ab/svt-barn.png"
     }
   ],
   "telefonguide": {
