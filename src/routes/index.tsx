@@ -150,8 +150,8 @@ function AppRad({ app }: { app: App }) {
         {arUtkast(app) ? <div className="mt-2"><PreliminartBadge /></div> : null}
       </th>
       <td className="px-5 py-5 leading-relaxed text-muted-foreground">{app.kortBeskrivning}</td>
-      <td className="px-5 py-5"><LevelBadge niva={installerad} size="sm" /></td>
-      <td className="px-5 py-5"><LevelBadge niva={basta} size="sm" outline /></td>
+      <td className="px-5 py-5"><LevelBadge niva={installerad} size="sm" outline /></td>
+      <td className="px-5 py-5"><LevelBadge niva={basta} size="sm" /></td>
     </tr>
   );
 }
