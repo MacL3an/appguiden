@@ -35,7 +35,7 @@ export const guide: Appguide = {
             "beskrivning": "Säljer uppmärksamhet: mer tid ger mer pengar"
           }
         ],
-        "forklaring": "Att betala direkt för en app, som engångsköp eller abonnemang, är en rimlig affärsmodell och ger inga poäng. Poäng ges när appen tjänar mer ju mer barnet använder den, eller när den försöker få barnet att göra köp i appen."
+        "forklaring": "Att betala direkt för en app, som engångsköp eller abonnemang, är en rimlig affärsmodell och ger inga poäng. Poäng ges när appen tjänar mer ju mer barnet använder den, eller när den försöker få barnet att göra köp i appen. Appar och spel som tar betalt direkt brukar inte heller ha beroendeframkallande mekanismer, eftersom de inte tjänar mer på att barnet fortsätter. Därför skulle klassiska tv-spel som man köper en gång, utan köp i spelet eller chatt med okända, i princip alltid få betyget grön."
       },
       {
         "id": "dragningskraft",
