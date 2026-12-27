@@ -1008,6 +1008,7 @@
     },
     {
       "id": "star-stable",
+      "logga": "/__l5e/assets-v1/73eb7331-5f32-41ab-89d5-2653d195568e/star-stable.png",
       "namn": "Star Stable",
       "kategori": "Spel",
       "aldersgrans": "PEGI 12 på Google Play i Sverige; 9+ i App Store",
@@ -1108,6 +1109,7 @@
     },
     {
       "id": "ea-sports-fc",
+      "logga": "/__l5e/assets-v1/f1d118ee-1d8f-4e4d-a128-4e98bf6be160/ea-sports-fc.png",
       "namn": "EA Sports FC",
       "kategori": "Spel",
       "aldersgrans": "PEGI 16 (FC 27)",
@@ -1208,6 +1210,7 @@
     },
     {
       "id": "mario-kart",
+      "logga": "/__l5e/assets-v1/d8ee939a-90a1-40b1-b77f-65bf95cb637d/mario-kart.png",
       "namn": "Mario Kart",
       "kategori": "Spel",
       "aldersgrans": "PEGI 3",
