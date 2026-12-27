@@ -32,6 +32,8 @@
  */
 
 @theme inline {
+  --font-sans: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -75,26 +77,26 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
+  --radius: 0.875rem;
+  --background: oklch(0.982 0.008 90);
+  --foreground: oklch(0.27 0.03 235);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
+  --card-foreground: oklch(0.27 0.03 235);
   --popover: var(--card);
   --popover-foreground: var(--card-foreground);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
+  --primary: oklch(0.42 0.07 215);
+  --primary-foreground: oklch(0.985 0.006 90);
+  --secondary: oklch(0.955 0.012 200);
+  --secondary-foreground: oklch(0.3 0.05 220);
+  --muted: oklch(0.96 0.01 90);
+  --muted-foreground: oklch(0.46 0.025 235);
+  --accent: oklch(0.945 0.018 200);
+  --accent-foreground: oklch(0.3 0.05 220);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
+  --border: oklch(0.9 0.012 90);
+  --input: oklch(0.86 0.014 90);
+  --ring: oklch(0.55 0.07 215);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -154,5 +156,28 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+  }
+}
+
+/* Trafikljusnivåer: färgen (--level) kommer från regelverket i datafilen. */
+@utility level-soft {
+  background-color: color-mix(in oklab, var(--level) 14%, var(--card));
+}
+@utility level-ink {
+  color: color-mix(in oklab, var(--level) 38%, var(--foreground));
+}
+@utility level-dot {
+  background-color: var(--level);
+}
+@utility level-edge {
+  border-color: color-mix(in oklab, var(--level) 40%, var(--card));
+}
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
   }
 }

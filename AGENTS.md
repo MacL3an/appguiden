@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- All visitor-facing content comes from `data/appguiden.json`; never invent copy beyond UI labels. Why: the owner requires the file as the single data source.
+- `src/data/appguiden.generated.ts` is built by `bun scripts/build-data.mjs`, which strips internal review fields; re-run it after changing the JSON and never import the raw JSON in app code. Why: internal notes must not reach the browser bundle.
+- Level colours come from `regelverk.nivaer[].farg` via the `--level` CSS variable and the `level-*` utilities, always with the level name in text.

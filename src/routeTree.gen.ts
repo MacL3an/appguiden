@@ -10,33 +10,53 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as SaGraderarViRouteImport } from './routes/sa-graderar-vi'
+import { Route as AppAppIdRouteImport } from './routes/app.$appId'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SaGraderarViRoute = SaGraderarViRouteImport.update({
+  id: '/sa-graderar-vi',
+  path: '/sa-graderar-vi',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AppAppIdRoute = AppAppIdRouteImport.update({
+  id: '/app/$appId',
+  path: '/app/$appId',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/sa-graderar-vi': typeof SaGraderarViRoute
+  '/app/$appId': typeof AppAppIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/sa-graderar-vi': typeof SaGraderarViRoute
+  '/app/$appId': typeof AppAppIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/sa-graderar-vi': typeof SaGraderarViRoute
+  '/app/$appId': typeof AppAppIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/sa-graderar-vi' | '/app/$appId'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/sa-graderar-vi' | '/app/$appId'
+  id: '__root__' | '/' | '/sa-graderar-vi' | '/app/$appId'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  SaGraderarViRoute: typeof SaGraderarViRoute
+  AppAppIdRoute: typeof AppAppIdRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +68,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sa-graderar-vi': {
+      id: '/sa-graderar-vi'
+      path: '/sa-graderar-vi'
+      fullPath: '/sa-graderar-vi'
+      preLoaderRoute: typeof SaGraderarViRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/app/$appId': {
+      id: '/app/$appId'
+      path: '/app/$appId'
+      fullPath: '/app/$appId'
+      preLoaderRoute: typeof AppAppIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  SaGraderarViRoute: SaGraderarViRoute,
+  AppAppIdRoute: AppAppIdRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
