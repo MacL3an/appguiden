@@ -1,16 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Search } from "lucide-react";
-import { useState } from "react";
 
-import { LevelBadge, levelStyle, PreliminartBadge } from "@/components/level";
+import { LevelBadge, PreliminartBadge } from "@/components/level";
 import { Input } from "@/components/ui/input";
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select";
 import type { App } from "@/data/types";
 import {
   arUtkast,
@@ -18,23 +10,13 @@ import {
   getNiva,
   guide,
   kanBli,
-  kategorier,
-  nivaer,
-  type Filter,
 } from "@/lib/guide";
-import { cn } from "@/lib/utils";
-
-const ALLA = "alla";
 
 export const Route = createFileRoute("/")({
-  validateSearch: (search: Record<string, unknown>): Filter => {
-    const out: Filter = {};
+  validateSearch: (search: Record<string, unknown>): { q?: string } => {
+    const out: { q?: string } = {};
     const q = search["q"];
-    const farg = search["farg"];
-    const kategori = search["kategori"];
     if (typeof q === "string" && q) out.q = q;
-    if (typeof farg === "string" && farg) out.farg = farg;
-    if (typeof kategori === "string" && kategori) out.kategori = kategori;
     return out;
   },
   head: () => ({
@@ -53,30 +35,23 @@ export const Route = createFileRoute("/")({
 function Index() {
   const search = Route.useSearch();
   const navigate = Route.useNavigate();
-  const [q, setQ] = useState(search.q ?? "");
+  const q = search.q ?? "";
 
-  function update(key: keyof Filter, value: string) {
+  function update(value: string) {
     void navigate({
       to: ".",
       replace: true,
       resetScroll: false,
-      search: (prev) => {
-        const next: Filter = { ...prev };
-        if (value) next[key] = value;
-        else delete next[key];
-        return next;
-      },
+      search: value ? { q: value } : {},
     });
   }
 
-  const appar = filtreraAppar(guide.appar, { ...search, q });
-  const harFilter = Boolean(q || search.farg || search.kategori);
+  const appar = filtreraAppar(guide.appar, { q });
 
   return (
     <div className="mx-auto max-w-5xl px-4">
       <section className="py-10 sm:py-14">
-        <p className="text-sm font-medium text-primary">{guide.webbplats.malgrupp}</p>
-        <h1 className="mt-2 text-3xl font-semibold text-balance sm:text-4xl">
+        <h1 className="text-3xl font-semibold text-balance sm:text-4xl">
           {guide.webbplats.arbetsnamn}
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-muted-foreground">
@@ -90,60 +65,23 @@ function Index() {
         </Link>
       </section>
 
-      <section aria-label="Sök och filtrera" className="space-y-4 rounded-2xl border bg-card p-4 sm:p-5">
-        <div className="grid gap-3 sm:grid-cols-[minmax(0,1fr)_16rem]">
-          <div className="relative">
-            <label htmlFor="sok" className="sr-only">
-              Sök app
-            </label>
-            <Search
-              aria-hidden
-              className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground"
-            />
-            <Input
-              id="sok"
-              type="search"
-              placeholder="Sök app"
-              value={q}
-              onChange={(e) => {
-                setQ(e.target.value);
-                update("q", e.target.value);
-              }}
-              className="h-11 bg-background pl-9 text-base"
-            />
-          </div>
-          <Select
-            value={search.kategori ?? ALLA}
-            onValueChange={(v) => update("kategori", v === ALLA ? "" : v)}
-          >
-            <SelectTrigger aria-label="Kategori" className="h-11 bg-background text-base">
-              <SelectValue>{search.kategori ?? "Alla kategorier"}</SelectValue>
-            </SelectTrigger>
-            <SelectContent>
-              <SelectItem value={ALLA}>Alla kategorier</SelectItem>
-              {kategorier.map((k) => (
-                <SelectItem key={k} value={k}>
-                  {k}
-                </SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
-        </div>
-
-        <div role="group" aria-label="Färg, som installerad" className="flex flex-wrap gap-2">
-          <FargKnapp aktiv={!search.farg} onClick={() => update("farg", "")}>
-            Alla färger
-          </FargKnapp>
-          {nivaer.map((n) => (
-            <FargKnapp
-              key={n.id}
-              aktiv={search.farg === n.id}
-              onClick={() => update("farg", search.farg === n.id ? "" : n.id)}
-            >
-              <span aria-hidden style={levelStyle(n)} className="level-dot size-2.5 rounded-full" />
-              {n.namn}
-            </FargKnapp>
-          ))}
+      <section aria-label="Sök appar" className="rounded-2xl border border-border bg-card p-4 sm:p-5">
+        <div className="relative">
+          <label htmlFor="sok" className="sr-only">
+            Sök app
+          </label>
+          <Search
+            aria-hidden
+            className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground"
+          />
+          <Input
+            id="sok"
+            type="search"
+            placeholder="Sök app"
+            value={q}
+            onChange={(e) => update(e.target.value)}
+            className="h-11 bg-background pl-9 text-base"
+          />
         </div>
       </section>
 
@@ -154,88 +92,67 @@ function Index() {
         {appar.length === 0 ? (
           <div className="mt-4 rounded-2xl border border-dashed p-8 text-center text-muted-foreground">
             <p>Inga appar matchar din sökning.</p>
-            {harFilter ? (
+            {q ? (
               <button
                 type="button"
                 onClick={() => {
-                  setQ("");
                   void navigate({ to: ".", replace: true, resetScroll: false, search: {} });
                 }}
                 className="mt-3 text-sm font-medium text-primary underline underline-offset-4"
               >
-                Rensa sökning och filter
+                Rensa sökning
               </button>
             ) : null}
           </div>
         ) : (
-          <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {appar.map((app) => (
-              <li key={app.id}>
-                <AppKort app={app} />
-              </li>
-            ))}
-          </ul>
+          <div
+            role="region"
+            aria-label="Appöversikt"
+            tabIndex={0}
+            className="mt-4 overflow-x-auto rounded-2xl border border-border bg-card focus-visible:ring-3 focus-visible:ring-ring focus-visible:outline-hidden"
+          >
+            <table className="w-full min-w-[720px] table-fixed text-left text-sm">
+              <caption className="sr-only">Appar och betyg</caption>
+              <thead className="bg-muted/60">
+                <tr className="border-b border-border">
+                  <th scope="col" className="w-[23%] px-5 py-4 font-semibold">App</th>
+                  <th scope="col" className="w-[35%] px-5 py-4 font-semibold">Kort beskrivning</th>
+                  <th scope="col" className="w-[20%] px-5 py-4 font-semibold">Som installerad</th>
+                  <th scope="col" className="w-[22%] px-5 py-4 font-semibold">Med bästa inställningar</th>
+                </tr>
+              </thead>
+              <tbody>
+                {appar.map((app) => <AppRad key={app.id} app={app} />)}
+              </tbody>
+            </table>
+          </div>
         )}
       </section>
     </div>
   );
 }
 
-function FargKnapp({
-  aktiv,
-  onClick,
-  children,
-}: {
-  aktiv: boolean;
-  onClick: () => void;
-  children: React.ReactNode;
-}) {
-  return (
-    <button
-      type="button"
-      aria-pressed={aktiv}
-      onClick={onClick}
-      className={cn(
-        "inline-flex h-10 items-center gap-2 rounded-full border px-4 text-sm font-medium transition-colors",
-        aktiv
-          ? "border-primary bg-primary text-primary-foreground"
-          : "border-input bg-background hover:bg-accent hover:text-accent-foreground",
-      )}
-    >
-      {children}
-    </button>
-  );
-}
-
-function AppKort({ app }: { app: App }) {
-  const niva = getNiva(app.betyg.somInstallerad.niva);
+function AppRad({ app }: { app: App }) {
+  const installerad = getNiva(app.betyg.somInstallerad.niva);
+  const basta = getNiva(app.betyg.medBastaInstallningar.niva);
   const battre = kanBli(app);
   return (
-    <Link
-      to="/app/$appId"
-      params={{ appId: app.id }}
-      className="flex h-full flex-col rounded-2xl border bg-card p-5 transition-shadow hover:shadow-md focus-visible:ring-3 focus-visible:ring-ring focus-visible:outline-hidden"
-    >
-      <p className="text-xs font-medium tracking-wide text-muted-foreground uppercase">
-        {app.kategori}
-      </p>
-      <h2 className="mt-1 text-xl font-semibold">{app.namn}</h2>
-      <p className="mt-2 text-[0.95rem] leading-relaxed text-muted-foreground">
-        {app.kortBeskrivning}
-      </p>
-      <p className="mt-3 text-sm">
-        <span className="font-medium">Åldersgräns:</span> {app.aldersgrans}
-      </p>
-      <div className="mt-auto pt-4">
-        <div className="space-y-2 border-t pt-4">
-          <p className="text-xs font-medium text-muted-foreground">Som installerad</p>
-          <div className="flex flex-wrap items-center gap-2">
-            <LevelBadge niva={niva} />
-            {battre ? <LevelBadge niva={battre} prefix="Kan bli" size="sm" outline /> : null}
-          </div>
-          {arUtkast(app) ? <PreliminartBadge /> : null}
-        </div>
-      </div>
-    </Link>
+    <tr className="border-b border-border align-top transition-colors last:border-b-0 hover:bg-muted/40">
+      <th scope="row" className="px-5 py-5 font-normal">
+        <Link
+          to="/app/$appId"
+          params={{ appId: app.id }}
+          className="text-base font-semibold text-primary underline underline-offset-4 focus-visible:ring-3 focus-visible:ring-ring focus-visible:outline-hidden"
+        >
+          {app.namn}
+        </Link>
+        <p className="mt-1 text-xs text-muted-foreground">{app.kategori}</p>
+        <p className="mt-2 text-xs text-muted-foreground">Åldersgräns: {app.aldersgrans}</p>
+        {arUtkast(app) ? <div className="mt-2"><PreliminartBadge /></div> : null}
+      </th>
+      <td className="px-5 py-5 leading-relaxed text-muted-foreground">{app.kortBeskrivning}</td>
+      <td className="px-5 py-5"><LevelBadge niva={installerad} size="sm" /></td>
+      <td className="px-5 py-5"><LevelBadge niva={basta} prefix={battre ? "Kan bli" : undefined} size="sm" outline /></td>
+    </tr>
   );
 }
