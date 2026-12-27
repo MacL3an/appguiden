@@ -50,7 +50,7 @@ export const Route = createFileRoute("/app/$appId")({
 
 function AppSida() {
   const app = Route.useLoaderData();
-  const { somInstallerad, medBastaInstallningar, alternativ } = app.betyg;
+  const { somInstallerad, medBastaInstallningar } = app.betyg;
   const utkast = arUtkast(app);
 
   return (
@@ -163,33 +163,6 @@ function AppSida() {
       <Sektion rubrik="Detta kvarstår">
         <p className="rounded-2xl bg-muted p-5 leading-relaxed">{app.detaljer.dettaKvarstar}</p>
       </Sektion>
-
-      {alternativ ? (
-        <Sektion rubrik="Alternativ">
-          <div
-            style={levelStyle(getNiva(alternativ.niva))}
-            className="level-edge rounded-2xl border bg-card p-5"
-          >
-            <h3 className="text-lg font-semibold">{alternativ.namn}</h3>
-            <p className="mt-1 leading-relaxed">{alternativ.beskrivning}</p>
-            <div className="mt-4 flex flex-wrap items-center gap-3">
-              <LevelBadge niva={getNiva(alternativ.niva)} />
-              <span className="text-sm text-muted-foreground">Summa {alternativ.summa} av 9</span>
-            </div>
-            <ul className="mt-4 space-y-2 text-sm">
-              {kriterier.map((k) => (
-                <li key={k.id} className="flex flex-wrap items-center gap-x-2 gap-y-1">
-                  <Pips poang={alternativ[k.id]} />
-                  <span className="font-medium">
-                    {k.namn}: {alternativ[k.id]} av 3
-                  </span>
-                  <span className="text-muted-foreground">– {skalaText(k.id, alternativ[k.id])}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </Sektion>
-      ) : null}
 
       <Sektion rubrik="Källor">
         <ul className="space-y-2">

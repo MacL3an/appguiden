@@ -11,7 +11,7 @@ export const guide: Appguide = {
     "malgrupp": "Föräldrar till barn i åldern 9–12 år"
   },
   "regelverk": {
-    "introduktion": "Varje app får 0–3 poäng på tre frågor. Ju lägre summa, desto bättre. Vi sätter två betyg: ett för appen som den är när du installerar den, och ett för appen med de bästa inställningarna en förälder kan göra.",
+    "introduktion": "Varje app får 0–3 poäng på tre frågor. Ju lägre summa, desto bättre. Vi sätter två betyg: ett för appen som den är när du installerar den, och ett för appen med de bästa inställningarna en förälder kan göra. Där kan det ingå att betala för en version utan reklam.",
     "kriterier": [
       {
         "id": "pengar",
@@ -115,11 +115,11 @@ export const guide: Appguide = {
         "min": 7,
         "max": 9,
         "farg": "#D13B3B",
-        "betydelse": "Vi avråder för barn i åldern 9–12 år."
+        "betydelse": "Vi rekommenderar inte appen."
       }
     ],
     "regler": [
-      "Inställningar kan bara förbättra dragningskraft och exponering. Affärsmodellen är densamma.",
+      "Inställningar i appen kan bara förbättra dragningskraft och exponering. Poängen för pengar kan bara bli bättre om du betalar för en version utan reklam.",
       "En inställning räknas bara om en förälder kan låsa den. Om barnet själv kan ändra den, eller koppla bort föräldern, räknas den inte.",
       "Tidsgränser förbättrar inte betyget. De begränsar användningen men ändrar inte appen.",
       "Om dragningskraften fortfarande är 3 med de bästa inställningarna är appen alltid röd.",
@@ -160,13 +160,13 @@ export const guide: Appguide = {
         },
         "sammanfattning": "TikTok är röd även med bästa möjliga inställningar. EU-kommissionen bötfällde TikTok i december 2026 för appens beroendeframkallande design. TikTok har sagt att företaget ska överklaga.",
         "gorSaHar": [
-          "Vänta så länge det går.",
-          "Om ditt barn är minst 13 år och har TikTok: koppla ihop era konton med Familjekoppling.",
+          "Vi rekommenderar inte TikTok. Blockera appen och tiktok.com.",
+          "Om barnet redan har TikTok: koppla ihop era konton med Familjekoppling.",
           "Stäng av personliga rekommendationer tillsammans.",
           "Sätt en tidsgräns i telefonen och håll TikTok utanför sovrummet."
         ],
         "dettaKvarstar": "Flödet finns kvar, och tonåringen kan koppla bort ditt konto. En tidsgräns minskar tiden men ändrar inte hur appen fungerar.",
-        "lasNerAppen": "1. För barn under 13 år: blockera TikTok i Skärmtid (iPhone) eller Family Link (Android), och blockera tiktok.com i webbläsaren.\n2. För äldre barn: kontrollera att den riktiga åldern är angiven i kontot.\n3. Skapa ett eget TikTok-konto och koppla ihop det med barnets genom Familjekoppling.\n4. Slå på begränsat läge och gör kontot privat.\n5. Begränsa kommentarer och stäng av sökfunktionen om du vill.\n6. Filtrera bort ord och ämnen som barnet inte ska se.\n7. Ställ in skärmtid och tider då appen ska vara stängd.\n8. Stäng av personliga rekommendationer i barnets app.\n\nDet här går inte att låsa: själva flödet och valet av personliga rekommendationer. Barnet kan också koppla bort dig. Enligt TikTok får du då ett meddelande, och inställningarna ligger kvar i 48 timmar. Den enda säkra spärren är att blockera appen.",
+        "lasNerAppen": "1. Blockera TikTok i Skärmtid (iPhone) eller Family Link (Android), och blockera tiktok.com i webbläsaren.\n\nOm barnet redan har TikTok:\n2. Kontrollera att den riktiga åldern är angiven i kontot.\n3. Skapa ett eget TikTok-konto och koppla ihop det med barnets genom Familjekoppling.\n4. Slå på begränsat läge och gör kontot privat.\n5. Begränsa kommentarer och stäng av sökfunktionen om du vill.\n6. Filtrera bort ord och ämnen som barnet inte ska se.\n7. Ställ in skärmtid och tider då appen ska vara stängd.\n8. Stäng av personliga rekommendationer i barnets app.\n\nDet här går inte att låsa: själva flödet och valet av personliga rekommendationer. Barnet kan också koppla bort dig. Enligt TikTok får du då ett meddelande, och inställningarna ligger kvar i 48 timmar. Den enda säkra spärren är att blockera appen.",
         "problematiskaFunktioner": [
           {
             "namn": "För dig-flödet",
@@ -258,14 +258,14 @@ export const guide: Appguide = {
         },
         "sammanfattning": "Skydden för tonåringar är bättre än hos många andra, men det beroendeframkallande flödet finns kvar. Därför är Instagram röd.",
         "gorSaHar": [
-          "Vänta tills barnet är minst 13 år.",
-          "Kontrollera att rätt födelseår är angivet, så att kontot blir ett tonårskonto.",
+          "Vi rekommenderar inte Instagram. Blockera appen och instagram.com.",
+          "Om barnet redan har Instagram: kontrollera att rätt födelseår är angivet, så att kontot får skydden för unga.",
           "Slå på vägledning i Familjecenter. Välj den extra vägledning som bara föräldrar kan ta bort, om den erbjuds.",
           "Välj ”Begränsat innehåll”.",
           "Sätt en tidsgräns i telefonen."
         ],
         "dettaKvarstar": "Reels och det rekommenderade flödet finns kvar. Jämförelse och social press går inte att ställa in bort.",
-        "lasNerAppen": "1. För barn under 13 år: blockera Instagram i Skärmtid (iPhone) eller Family Link (Android), och blockera instagram.com i webbläsaren.\n2. För äldre barn: kontrollera födelseåret, så att kontot blir ett tonårskonto.\n3. Öppna Familjecenter i Instagram på din telefon och bjud in barnet till vägledning.\n4. Välj den extra vägledning som bara föräldrar kan ta bort, om den erbjuds. Den finns i EU.\n5. Välj ”Begränsat innehåll”.\n6. Kontrollera att kontot är privat och att bara personer som barnet följer kan skicka meddelanden.\n7. Ställ in en daglig tidsgräns och ett viloläge på natten.\n\nDet här går inte att låsa: Reels och Utforska går inte att stänga av. Vanlig vägledning kan barnet avsluta själv, men du får ett meddelande.",
+        "lasNerAppen": "1. Blockera Instagram i Skärmtid (iPhone) eller Family Link (Android), och blockera instagram.com i webbläsaren.\n\nOm barnet redan har Instagram:\n2. Kontrollera födelseåret, så att kontot får skydden för unga.\n3. Öppna Familjecenter i Instagram på din telefon och bjud in barnet till vägledning.\n4. Välj den extra vägledning som bara föräldrar kan ta bort, om den erbjuds. Den finns i EU.\n5. Välj ”Begränsat innehåll”.\n6. Kontrollera att kontot är privat och att bara personer som barnet följer kan skicka meddelanden.\n7. Ställ in en daglig tidsgräns och ett viloläge på natten.\n\nDet här går inte att låsa: Reels och Utforska går inte att stänga av. Vanlig vägledning kan barnet avsluta själv, men du får ett meddelande.",
         "problematiskaFunktioner": [
           {
             "namn": "Reels",
@@ -357,15 +357,15 @@ export const guide: Appguide = {
         },
         "sammanfattning": "Snapchat liknar en vanlig meddelandeapp men är byggd för att barnet ska komma tillbaka varje dag. Föräldrar kan se en del, men styra ganska lite.",
         "gorSaHar": [
-          "Säg ”inte än” om barnet är under 13 år.",
-          "Ange barnets riktiga födelseår, annars kan skydden för unga utebli.",
+          "Vi rekommenderar inte Snapchat. Blockera appen.",
+          "Om barnet redan har Snapchat: ange barnets riktiga födelseår, annars kan skydden för unga utebli.",
           "Koppla ihop era konton i Family Center.",
           "Begränsa känsligt innehåll och stäng av svaren från My AI.",
           "Kom överens om att bara godkänna personer som barnet känner i verkligheten.",
           "Sätt en tidsgräns i telefonen."
         ],
         "dettaKvarstar": "Streaks, Spotlight och kartan finns kvar. Föräldrar kan se vilka barnet har kontakt med men inte vad som skrivs.",
-        "lasNerAppen": "1. Kontrollera att barnets riktiga födelseår står i Snapchat. Det styr vilka skydd som gäller.\n2. Installera Snapchat på din egen telefon och bli vän med barnet i appen.\n3. Öppna Family Center i din app och bjud in barnet. Barnet måste godkänna inbjudan.\n4. Slå på begränsningen av känsligt innehåll i Family Center.\n5. Stäng av svaren från My AI i Family Center.\n6. Gå igenom vänlistan tillsammans och ta bort alla som barnet inte känner.\n7. Öppna kartan på barnets telefon och slå på spökläge, så att ingen ser var barnet är. Barnet kan stänga av det igen.\n8. Sätt en tidsgräns i telefonen med Skärmtid (iPhone) eller Family Link (Android).\n\nDet här går inte att låsa: vi har inte hittat någon spärr för streaks, Spotlight eller kartan. Vill du vara säker på att slippa dem behöver du blockera hela appen.",
+        "lasNerAppen": "1. Blockera Snapchat i Skärmtid (iPhone) eller Family Link (Android).\n\nOm barnet redan har Snapchat:\n2. Kontrollera att barnets riktiga födelseår står i Snapchat. Det styr vilka skydd som gäller.\n3. Installera Snapchat på din egen telefon och bli vän med barnet i appen.\n4. Öppna Family Center i din app och bjud in barnet. Barnet måste godkänna inbjudan.\n5. Slå på begränsningen av känsligt innehåll i Family Center.\n6. Stäng av svaren från My AI i Family Center.\n7. Gå igenom vänlistan tillsammans och ta bort alla som barnet inte känner.\n8. Öppna kartan på barnets telefon och slå på spökläge, så att ingen ser var barnet är. Barnet kan stänga av det igen.\n9. Sätt en tidsgräns i telefonen med Skärmtid (iPhone) eller Family Link (Android).\n\nDet här går inte att låsa: vi har inte hittat någon spärr för streaks, Spotlight eller kartan. Vill du vara säker på att slippa dem behöver du blockera hela appen.",
         "problematiskaFunktioner": [
           {
             "namn": "Kartan (Snap Map)",
@@ -456,40 +456,32 @@ export const guide: Appguide = {
           "niva": "rod"
         },
         "medBastaInstallningar": {
-          "pengar": 3,
+          "pengar": 1,
           "dragningskraft": 2,
           "exponering": 1,
-          "summa": 6,
-          "niva": "orange"
-        },
-        "alternativ": {
-          "namn": "För 13–15 år",
-          "beskrivning": "Tonåringar kan själva avsluta övervakningen. Spärren för Shorts går därför inte att låsa, och YouTube förblir röd.",
-          "pengar": 3,
-          "dragningskraft": 3,
-          "exponering": 1,
-          "summa": 7,
-          "niva": "rod"
+          "summa": 4,
+          "niva": "gul"
         }
       },
       "detaljer": {
         "omAppen": "På YouTube finns videor om nästan allt. Mycket är lärorikt och roligt, men appen föreslår hela tiden nya videor. Shorts är ett flöde av korta klipp som liknar TikTok.",
         "affarsmodell": "YouTube ägs av Google. Gratisversionen tjänar pengar på reklam. Det finns också ett betalt abonnemang utan de flesta annonser.",
         "motivering": {
-          "pengar": "Reklam är grunden i gratisversionen, så längre tittartid ger högre intäkter.",
+          "pengar": "Reklam är grunden i gratisversionen, så längre tittartid ger högre intäkter. Med YouTube Premium för familjen slipper barnet YouTubes annonser, men reklam och sponsring inuti videorna finns kvar.",
           "dragningskraft": "Shorts är ett oändligt flöde. För barn under 13 kan en förälder sätta gränsen till noll. Enstaka Shorts kan ändå synas i sökningar och på startsidan, och vanliga rekommendationer finns kvar.",
           "exponering": "Vem som helst kan ladda upp videor. Ett övervakat konto filtrerar en del av det olämpliga innehållet."
         },
-        "sammanfattning": "YouTube är ett gränsfall. För barn under 13 kan appen bli orange om du stänger flödet med Shorts och även blockerar YouTube i webbläsaren.",
+        "sammanfattning": "YouTube är ett gränsfall. Appen kan bli gul om du betalar för YouTube Premium för familjen, stänger flödet med Shorts och även blockerar YouTube i webbläsaren. Utan Premium blir den orange.",
         "gorSaHar": [
           "Skapa ett övervakat konto till barnet.",
+          "Skaffa YouTube Premium för familjen, så slipper barnet YouTubes annonser.",
           "Välj innehållsnivån Äldre barn för 9–12 år.",
           "Sätt gränsen för Shorts till noll minuter.",
           "Lås automatisk uppspelning.",
           "Blockera youtube.com i webbläsaren."
         ],
-        "dettaKvarstar": "Appen fortsätter att föreslå nya videor, enstaka Shorts kan dyka upp och reklamen finns kvar i gratisversionen.",
-        "lasNerAppen": "1. Skapa ett Google-konto till barnet i Family Link, med rätt födelsedatum.\n2. Öppna YouTube på din telefon och gå till Familjecenter. Välj barnet.\n3. Välj innehållsnivån ”Äldre barn” för 9–12 år.\n4. Öppna Tidshantering och sätt den dagliga gränsen för Shorts till noll minuter.\n5. Slå på ”Inaktivera automatisk uppspelning och automatisk scrollning”.\n6. Blockera youtube.com i barnets webbläsare, annars går Shorts att nå den vägen.\n7. Kontrollera på barnets telefon att det är inloggat på rätt konto och att Shorts-flödet är stängt.\n\nGäller barn under 13 år. En tonåring kan själv avsluta övervakningen.",
+        "dettaKvarstar": "Appen fortsätter att föreslå nya videor, enstaka Shorts kan dyka upp och reklamen finns kvar i gratisversionen. Även med Premium finns reklam och sponsring inuti videorna kvar.",
+        "lasNerAppen": "1. Skapa ett Google-konto till barnet i Family Link, med rätt födelsedatum.\n2. Öppna YouTube på din telefon och gå till Familjecenter. Välj barnet.\n3. Välj innehållsnivån ”Äldre barn” för 9–12 år.\n4. Öppna Tidshantering och sätt den dagliga gränsen för Shorts till noll minuter.\n5. Slå på ”Inaktivera automatisk uppspelning och automatisk scrollning”.\n6. Blockera youtube.com i barnets webbläsare, annars går Shorts att nå den vägen.\n7. Kontrollera på barnets telefon att det är inloggat på rätt konto och att Shorts-flödet är stängt.\n8. Skaffa YouTube Premium för familjen och kontrollera att annonserna är borta på barnets konto.\n\nGäller barn under 13 år. En tonåring kan själv avsluta övervakningen.",
         "problematiskaFunktioner": [
           {
             "namn": "Shorts",
@@ -514,6 +506,10 @@ export const guide: Appguide = {
         ]
       },
       "kallor": [
+        {
+          "titel": "YouTube om barnkonton och Premium för familjen",
+          "url": "https://support.google.com/youtubekids/answer/10315824?hl=sv"
+        },
         {
           "titel": "YouTubes hjälpsida om föräldrakontroller",
           "url": "https://support.google.com/youtube/answer/13877231"
@@ -560,32 +556,37 @@ export const guide: Appguide = {
           "niva": "orange"
         },
         "medBastaInstallningar": {
-          "pengar": 3,
+          "pengar": 1,
           "dragningskraft": 1,
           "exponering": 0,
-          "summa": 4,
-          "niva": "gul"
+          "summa": 2,
+          "niva": "gron"
         }
       },
       "detaljer": {
         "omAppen": "YouTube Kids är en egen app med videor som ska passa barn. Föräldern skapar en profil och väljer innehållsnivå. Det strängaste läget visar bara sådant som föräldern själv har godkänt.",
         "affarsmodell": "Appen är gratis och tjänar pengar på reklam. Den ägs av Google.",
         "motivering": {
-          "pengar": "Appen visar ett begränsat antal granskade annonser. De går inte att klicka på.",
+          "pengar": "Appen visar ett begränsat antal granskade annonser. De går inte att klicka på. Med YouTube Premium försvinner de, men videor som i sig är reklam kan finnas kvar.",
           "dragningskraft": "Appen föreslår nya videor. När du godkänner innehållet själv försvinner sökningen, och förslagen kommer bara från det du har godkänt.",
           "exponering": "Filtren är automatiska och kan missa olämpliga videor. Med endast godkänt innehåll bestämmer föräldern vad som visas."
         },
-        "sammanfattning": "Ett bättre val än vanliga YouTube för yngre barn, särskilt om du själv väljer kanalerna.",
+        "sammanfattning": "Ett bättre val än vanliga YouTube för yngre barn, särskilt om du själv väljer kanalerna. Appen kan bli grön om du dessutom betalar för YouTube Premium. Utan Premium blir den gul.",
         "gorSaHar": [
           "Välj ”Godkänn innehållet själv”.",
           "Välj ut kanaler och videor tillsammans.",
+          "Skaffa YouTube Premium och aktivera det i YouTube Kids, så försvinner annonserna.",
           "Lås automatisk uppspelning.",
           "Byt ut multiplikationstalet mot en egen kod."
         ],
-        "dettaKvarstar": "Reklamen finns kvar i gratisversionen.",
-        "lasNerAppen": "1. Öppna YouTube Kids på barnets telefon och gå till föräldrainställningarna.\n2. Byt till en egen kod. Standardspärren är ett multiplikationstal, som många 9–12-åringar klarar.\n3. Öppna barnets profil och välj ”Godkänn innehållet själv”. Det kan också heta ”Endast godkänt innehåll”.\n4. Välj de kanaler och videor som barnet får se.\n5. Öppna Familjecenter i YouTube och slå på ”Inaktivera automatisk uppspelning”, så att barnet inte kan slå på den igen.\n6. Blockera den vanliga YouTube-appen och youtube.com om barnet bara ska använda YouTube Kids."
+        "dettaKvarstar": "Reklamen finns kvar i gratisversionen. Med Premium kan det fortfarande finnas videor som i sig är reklam.",
+        "lasNerAppen": "1. Öppna YouTube Kids på barnets telefon och gå till föräldrainställningarna.\n2. Byt till en egen kod. Standardspärren är ett multiplikationstal, som många 9–12-åringar klarar.\n3. Öppna barnets profil och välj ”Godkänn innehållet själv”. Det kan också heta ”Endast godkänt innehåll”.\n4. Välj de kanaler och videor som barnet får se.\n5. Öppna Familjecenter i YouTube och slå på ”Inaktivera automatisk uppspelning”, så att barnet inte kan slå på den igen.\n6. Blockera den vanliga YouTube-appen och youtube.com om barnet bara ska använda YouTube Kids.\n7. Har du YouTube Premium: aktivera det med ditt eget Google-konto i YouTube Kids på barnets telefon. Det måste göras på varje enhet."
       },
       "kallor": [
+        {
+          "titel": "YouTube Premium i YouTube Kids",
+          "url": "https://support.google.com/youtubekids/answer/7030712?hl=sv"
+        },
         {
           "titel": "YouTube Kids information till föräldrar",
           "url": "https://www.youtube.com/intl/ALL_in/kids/parent-resources/"
@@ -625,15 +626,6 @@ export const guide: Appguide = {
         },
         "medBastaInstallningar": {
           "pengar": 1,
-          "dragningskraft": 2,
-          "exponering": 2,
-          "summa": 5,
-          "niva": "orange"
-        },
-        "alternativ": {
-          "namn": "Endast godkända webbplatser",
-          "beskrivning": "Om barnet bara kan öppna webbplatser som du har godkänt blir webbläsaren gul.",
-          "pengar": 1,
           "dragningskraft": 1,
           "exponering": 1,
           "summa": 3,
@@ -645,12 +637,12 @@ export const guide: Appguide = {
         "affarsmodell": "Webbläsaren är gratis. Företagen bakom tjänar främst pengar på sökreklam och avtal med sökmotorer. Själva webbläsaren visar normalt ingen egen reklam.",
         "motivering": {
           "pengar": "Reklamintäkterna finns runt webbläsaren men styr inte själva verktyget.",
-          "dragningskraft": "Utan spärrar går det att öppna TikTok och andra oändliga flöden. Med Skärmtid eller Family Link kan du blockera de webbplatserna.",
-          "exponering": "Utan spärrar finns ingen gräns för vad barnet kan hitta. Ett filter stoppar mycket men inte allt."
+          "dragningskraft": "Utan spärrar går det att öppna TikTok och andra oändliga flöden. Med Skärmtid eller Family Link kan du tillåta bara de webbplatser du har godkänt.",
+          "exponering": "Utan spärrar finns ingen gräns för vad barnet kan hitta. Med bara godkända webbplatser är risken liten. Ett filter stoppar mycket men inte allt."
         },
-        "sammanfattning": "En webbläsare utan spärrar är en av de största riskerna i telefonen. Med rätt spärrar kan den fungera bra.",
+        "sammanfattning": "En webbläsare utan spärrar är en av de största riskerna i telefonen. Om barnet bara kan öppna webbplatser som du har godkänt blir den gul. Med enbart ett filter blir den orange.",
         "gorSaHar": [
-          "Tillåt bara godkända webbplatser för yngre barn.",
+          "Tillåt bara godkända webbplatser.",
           "Använd annars filtret för vuxeninnehåll och blockera enskilda webbplatser.",
           "Blockera alla webbläsare utom den som omfattas av filtret.",
           "Lägg gärna till NextDNS som ett extra skydd."
@@ -710,13 +702,13 @@ export const guide: Appguide = {
         },
         "sammanfattning": "Discord med några kända vänner är något helt annat än Discord på öppna servrar. Appen skiljer inte tydligt på dem.",
         "gorSaHar": [
-          "Vänta tills barnet är minst 13 år och ange rätt ålder.",
+          "Ange barnets riktiga ålder.",
           "Koppla ihop era konton i Family Center.",
           "Begränsa vem som kan skicka direktmeddelanden.",
           "Gå igenom servrarna tillsammans."
         ],
         "dettaKvarstar": "Du kan inte läsa meddelanden, ta bort barnet från en server eller hindra att barnet kopplar bort dig. Du får e-post om det händer.",
-        "lasNerAppen": "1. Kontrollera att kontot har barnets riktiga ålder, så att tonårsskydden gäller.\n2. Öppna Family Center i Discord på båda telefonerna och koppla ihop kontona.\n3. Begränsa vem som får skicka direktmeddelanden till barnet.\n4. Slå på filtret för känsligt innehåll.\n5. Gå igenom serverlistan tillsammans och lämna servrar med okända.\n6. Kom överens om att barnet frågar innan det går med i en ny server.\n\nDet här går inte att låsa: barnet kan själv koppla bort dig i Family Center och gå med i nya servrar. För barn under 13 är det säkraste att blockera appen."
+        "lasNerAppen": "1. Kontrollera att kontot har barnets riktiga ålder, så att tonårsskydden gäller.\n2. Öppna Family Center i Discord på båda telefonerna och koppla ihop kontona.\n3. Begränsa vem som får skicka direktmeddelanden till barnet.\n4. Slå på filtret för känsligt innehåll.\n5. Gå igenom serverlistan tillsammans och lämna servrar med okända.\n6. Kom överens om att barnet frågar innan det går med i en ny server.\n\nDet här går inte att låsa: barnet kan själv koppla bort dig i Family Center och gå med i nya servrar. Den enda säkra spärren är att blockera appen."
       },
       "kallor": [
         {
@@ -997,15 +989,6 @@ export const guide: Appguide = {
           "exponering": 1,
           "summa": 2,
           "niva": "gron"
-        },
-        "alternativ": {
-          "namn": "Om föräldrakontroller saknas",
-          "beskrivning": "Alla i Sverige kanske inte har fått föräldrafunktionerna ännu. Utan dem går inget att låsa, och betyget förblir orange.",
-          "pengar": 1,
-          "dragningskraft": 2,
-          "exponering": 2,
-          "summa": 5,
-          "niva": "orange"
         }
       },
       "detaljer": {
@@ -1024,7 +1007,7 @@ export const guide: Appguide = {
           "Prata om hur man beter sig i gruppchattar."
         ],
         "dettaKvarstar": "Utan föräldrakontroller finns Kanaler och Status kvar, och barnet kan ändra inställningarna. Även med föräldrakontroller kan det finnas okända i en grupp.",
-        "lasNerAppen": "Barn under 13 år\n1. Uppdatera WhatsApp på båda telefonerna och se om du kan skapa ett föräldrastyrt konto.\n2. Ha båda telefonerna till hands och koppla ihop dem med QR-koden.\n3. Välj en PIN-kod som barnet inte känner till.\n4. Bestäm vem som får kontakta barnet och vilka grupper det får gå med i.\n5. Finns inte funktionen: vänta med WhatsApp, eftersom åldersgränsen för vanliga konton är 13 år.\n\n13–17 år\n1. Öppna Inställningar och leta efter Föräldrakontroller.\n2. Koppla ihop kontona och välj en PIN-kod.\n3. Ställ in Kanaler på ”Ingen” och blockera Status.\n4. Avsluta kanaler som barnet redan följer. De påverkas inte av spärren.\n5. Lås integritetsinställningarna, så att bara kontakter kan lägga till barnet i grupper.\n\nSaknas föräldrakontroller går inget i WhatsApp att låsa. Gå då igenom inställningarna tillsammans: grupper, okända samtal, profilbild och senast sedd."
+        "lasNerAppen": "Barn under 13 år\n1. Uppdatera WhatsApp på båda telefonerna och se om du kan skapa ett föräldrastyrt konto.\n2. Ha båda telefonerna till hands och koppla ihop dem med QR-koden.\n3. Välj en PIN-kod som barnet inte känner till.\n4. Bestäm vem som får kontakta barnet och vilka grupper det får gå med i.\n5. Finns inte funktionen: avstå från WhatsApp, eftersom åldersgränsen för vanliga konton är 13 år.\n\n13–17 år\n1. Öppna Inställningar och leta efter Föräldrakontroller.\n2. Koppla ihop kontona och välj en PIN-kod.\n3. Ställ in Kanaler på ”Ingen” och blockera Status.\n4. Avsluta kanaler som barnet redan följer. De påverkas inte av spärren.\n5. Lås integritetsinställningarna, så att bara kontakter kan lägga till barnet i grupper.\n\nSaknas föräldrakontroller går inget i WhatsApp att låsa. Gå då igenom inställningarna tillsammans: grupper, okända samtal, profilbild och senast sedd."
       },
       "kallor": [
         {
@@ -1065,10 +1048,10 @@ export const guide: Appguide = {
           "niva": "gul"
         },
         "medBastaInstallningar": {
-          "pengar": 1,
+          "pengar": 0,
           "dragningskraft": 1,
           "exponering": 2,
-          "summa": 4,
+          "summa": 3,
           "niva": "gul"
         }
       },
@@ -1076,13 +1059,13 @@ export const guide: Appguide = {
         "omAppen": "ChatGPT svarar på frågor, förklarar skoluppgifter, skriver texter och skapar bilder. Den låter säker även när den har fel. Vissa unga använder den också för att prata om känslor.",
         "affarsmodell": "Grundversionen är gratis och kan visa reklam. OpenAI säljer också abonnemang. Enligt OpenAI visas ingen reklam för konton som har identifierats som tillhörande någon under 18.",
         "motivering": {
-          "pengar": "Abonnemang är en viktig inkomst, vilket är bra. Poängen kommer av att gratisversionen kan visa reklam för vuxna.",
+          "pengar": "Abonnemang är en viktig inkomst, vilket är bra. Poängen kommer av att gratisversionen kan visa reklam för vuxna. Med abonnemanget Plus visas ingen reklam.",
           "dragningskraft": "Det finns inget flöde, men appen är alltid tillgänglig och lätt att fastna i ett samtal med.",
           "exponering": "Svaren kan vara felaktiga eller olämpliga, och barnet kan börja lita på AI:n som på en vän. Tonåringen kan själv koppla bort föräldern, så kontrollerna ger inget poängavdrag."
         },
         "sammanfattning": "Användbar tillsammans med en vuxen, men inte en ersättning för människor. Organisationen Common Sense Media bedömde i oktober 2026 tonårsversionen som en oacceptabel risk, vilket är strängare än vårt betyg.",
         "gorSaHar": [
-          "Vänta tills barnet är minst 13 år och ange rätt ålder.",
+          "Ange barnets riktiga ålder.",
           "Koppla ihop era konton.",
           "Använd appen tillsammans i början.",
           "Lär barnet att kontrollera viktiga svar.",
@@ -1195,15 +1178,6 @@ export const guide: Appguide = {
           "exponering": 0,
           "summa": 1,
           "niva": "gron"
-        },
-        "alternativ": {
-          "namn": "Med flerspelarläge för vänner",
-          "beskrivning": "Om du tillåter spel med vänner ökar risken lite, men appen är fortfarande grön.",
-          "pengar": 0,
-          "dragningskraft": 1,
-          "exponering": 1,
-          "summa": 2,
-          "niva": "gron"
         }
       },
       "detaljer": {
@@ -1263,10 +1237,10 @@ export const guide: Appguide = {
           "niva": "gul"
         },
         "medBastaInstallningar": {
-          "pengar": 1,
+          "pengar": 0,
           "dragningskraft": 1,
           "exponering": 0,
-          "summa": 2,
+          "summa": 1,
           "niva": "gron"
         }
       },
@@ -1274,13 +1248,13 @@ export const guide: Appguide = {
         "omAppen": "Spotify har musik, poddar och ljudböcker. Appen innehåller även videor och rekommenderar nytt utifrån vad man lyssnar på.",
         "affarsmodell": "Omkring 90 procent av intäkterna kommer från abonnemang och resten från reklam.",
         "motivering": {
-          "pengar": "Abonnemang är den viktigaste inkomsten, vilket är bra. Poängen kommer av att gratisversionen har reklam.",
+          "pengar": "Abonnemang är den viktigaste inkomsten, vilket är bra. Poängen kommer av att gratisversionen har reklam. Med Premium Family är musiken reklamfri, och barnet kan inte göra köp i ett hanterat konto.",
           "dragningskraft": "Appen har rullande videor bredvid musiken. I ett hanterat konto är video avstängt från början.",
           "exponering": "Viss musik och vissa poddar passar inte barn. I ett hanterat konto är grovt språk bortfiltrerat, och poddar och meddelanden saknas."
         },
         "sammanfattning": "Ett tryggt val för de flesta barn, särskilt med ett hanterat konto.",
         "gorSaHar": [
-          "Skapa ett hanterat konto om barnet är under 13. Det är gratis.",
+          "Skapa ett hanterat konto om barnet är under 13. Det är gratis, men med Premium Family slipper barnet reklamen.",
           "Låt grovt språk och video vara avstängda.",
           "Blockera artister eller låtar som inte passar."
         ],

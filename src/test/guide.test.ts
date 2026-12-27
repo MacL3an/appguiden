@@ -10,7 +10,7 @@ const app = (id: string) => {
 
 describe("Kan bli …", () => {
   it("visas när betyget med bästa inställningar har en bättre färg", () => {
-    expect(kanBli(app("youtube"))?.namn).toBe("Orange");
+    expect(kanBli(app("youtube"))?.namn).toBe("Gul");
     expect(kanBli(app("minecraft"))?.namn).toBe("Grön");
   });
 
@@ -45,13 +45,11 @@ describe("filter", () => {
 
 
 describe("uppdaterad betalmodell", () => {
-  it("ger Minecraft noll pengapoäng för direktköp och grönt alternativ", () => {
+  it("ger Minecraft noll pengapoäng för direktköp", () => {
     const betyg = app("minecraft").betyg;
     expect(betyg.somInstallerad.pengar).toBe(0);
     expect(betyg.somInstallerad.summa).toBe(3);
     expect(betyg.medBastaInstallningar.pengar).toBe(0);
     expect(betyg.medBastaInstallningar.summa).toBe(1);
-    expect(betyg.alternativ?.summa).toBe(2);
-    expect(betyg.alternativ?.niva).toBe("gron");
   });
 });

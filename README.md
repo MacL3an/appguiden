@@ -4,7 +4,7 @@ Bygg en mobilanpassad webbplats på svenska som hjälper föräldrar att välja 
 
 Startsida: ingress, sökfält, filter på färg och kategori samt ett kort per app med namn, kort beskrivning, åldersgräns och betyget "Som installerad". Visa "Kan bli …" när betyget med bästa inställningar har en bättre färg.
 
-Detaljsida per app: båda betygen, poäng och motivering för varje kriterium, den längre beskrivningen, affärsmodell, "Gör så här", "Detta kvarstår", eventuellt alternativ, källor och datum.
+Detaljsida per app: båda betygen, poäng och motivering för varje kriterium, den längre beskrivningen, affärsmodell, "Gör så här", "Detta kvarstår", källor och datum.
 
 Sidan "Så graderar vi": hela regelverket med skalor, nivåer och regler.
 

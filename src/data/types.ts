@@ -2,7 +2,6 @@ export type KriteriumId = "pengar" | "dragningskraft" | "exponering";
 export type NivaId = "gron" | "gul" | "orange" | "rod";
 
 export type Betyg = Record<KriteriumId, number> & { summa: number; niva: NivaId };
-export type AlternativBetyg = Betyg & { namn: string; beskrivning: string };
 
 export type Kriterium = {
   id: KriteriumId;
@@ -31,7 +30,6 @@ export type App = {
   betyg: {
     somInstallerad: Betyg;
     medBastaInstallningar: Betyg;
-    alternativ?: AlternativBetyg;
   };
   detaljer: {
     omAppen: string;
