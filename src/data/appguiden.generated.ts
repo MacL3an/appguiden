@@ -2,7 +2,7 @@
 import type { Appguide } from "./types";
 
 export const guide: Appguide = {
-  "version": "0.5",
+  "version": "0.7",
   "sprak": "sv",
   "uppdaterad": "2026-12-27",
   "webbplats": {
@@ -166,7 +166,33 @@ export const guide: Appguide = {
           "Sätt en tidsgräns i telefonen och håll TikTok utanför sovrummet."
         ],
         "dettaKvarstar": "Flödet finns kvar, och tonåringen kan koppla bort ditt konto. En tidsgräns minskar tiden men ändrar inte hur appen fungerar.",
-        "lasNerAppen": "1. För barn under 13 år: blockera TikTok i Skärmtid (iPhone) eller Family Link (Android), och blockera tiktok.com i webbläsaren.\n2. För äldre barn: kontrollera att den riktiga åldern är angiven i kontot.\n3. Skapa ett eget TikTok-konto och koppla ihop det med barnets genom Familjekoppling.\n4. Slå på begränsat läge och gör kontot privat.\n5. Begränsa kommentarer och stäng av sökfunktionen om du vill.\n6. Filtrera bort ord och ämnen som barnet inte ska se.\n7. Ställ in skärmtid och tider då appen ska vara stängd.\n8. Stäng av personliga rekommendationer i barnets app.\n\nDet här går inte att låsa: själva flödet och valet av personliga rekommendationer. Barnet kan också koppla bort dig. Enligt TikTok får du då ett meddelande, och inställningarna ligger kvar i 48 timmar. Den enda säkra spärren är att blockera appen."
+        "lasNerAppen": "1. För barn under 13 år: blockera TikTok i Skärmtid (iPhone) eller Family Link (Android), och blockera tiktok.com i webbläsaren.\n2. För äldre barn: kontrollera att den riktiga åldern är angiven i kontot.\n3. Skapa ett eget TikTok-konto och koppla ihop det med barnets genom Familjekoppling.\n4. Slå på begränsat läge och gör kontot privat.\n5. Begränsa kommentarer och stäng av sökfunktionen om du vill.\n6. Filtrera bort ord och ämnen som barnet inte ska se.\n7. Ställ in skärmtid och tider då appen ska vara stängd.\n8. Stäng av personliga rekommendationer i barnets app.\n\nDet här går inte att låsa: själva flödet och valet av personliga rekommendationer. Barnet kan också koppla bort dig. Enligt TikTok får du då ett meddelande, och inställningarna ligger kvar i 48 timmar. Den enda säkra spärren är att blockera appen.",
+        "problematiskaFunktioner": [
+          {
+            "namn": "För dig-flödet",
+            "beskrivning": "Ett flöde utan slut som anpassas efter vad barnet stannar kvar vid. Det finns ingen naturlig punkt där det är dags att sluta."
+          },
+          {
+            "namn": "Automatisk uppspelning",
+            "beskrivning": "Nästa video startar direkt, så barnet behöver aldrig välja att fortsätta. EU-kommissionen har pekat ut både detta och det oändliga flödet som beroendeframkallande."
+          },
+          {
+            "namn": "Korta videor",
+            "beskrivning": "Varje video är så kort att det alltid känns som att man hinner med en till."
+          },
+          {
+            "namn": "Gillamarkeringar och följare",
+            "beskrivning": "Siffrorna är synliga och kan göra att barnet mäter sitt eget värde i dem."
+          },
+          {
+            "namn": "Trender och utmaningar",
+            "beskrivning": "Det som är populärt sprids snabbt. Det mesta är ofarligt, men en del kan vara farligt eller elakt att härma."
+          },
+          {
+            "namn": "Offentligt konto",
+            "beskrivning": "Konton för 13–15-åringar är privata från början, men barnet kan själv göra kontot offentligt om föräldern inte har låst det."
+          }
+        ]
       },
       "kallor": [
         {
@@ -239,7 +265,33 @@ export const guide: Appguide = {
           "Sätt en tidsgräns i telefonen."
         ],
         "dettaKvarstar": "Reels och det rekommenderade flödet finns kvar. Jämförelse och social press går inte att ställa in bort.",
-        "lasNerAppen": "1. För barn under 13 år: blockera Instagram i Skärmtid (iPhone) eller Family Link (Android), och blockera instagram.com i webbläsaren.\n2. För äldre barn: kontrollera födelseåret, så att kontot blir ett tonårskonto.\n3. Öppna Familjecenter i Instagram på din telefon och bjud in barnet till vägledning.\n4. Välj den extra vägledning som bara föräldrar kan ta bort, om den erbjuds. Den finns i EU.\n5. Välj ”Begränsat innehåll”.\n6. Kontrollera att kontot är privat och att bara personer som barnet följer kan skicka meddelanden.\n7. Ställ in en daglig tidsgräns och ett viloläge på natten.\n\nDet här går inte att låsa: Reels och Utforska går inte att stänga av. Vanlig vägledning kan barnet avsluta själv, men du får ett meddelande."
+        "lasNerAppen": "1. För barn under 13 år: blockera Instagram i Skärmtid (iPhone) eller Family Link (Android), och blockera instagram.com i webbläsaren.\n2. För äldre barn: kontrollera födelseåret, så att kontot blir ett tonårskonto.\n3. Öppna Familjecenter i Instagram på din telefon och bjud in barnet till vägledning.\n4. Välj den extra vägledning som bara föräldrar kan ta bort, om den erbjuds. Den finns i EU.\n5. Välj ”Begränsat innehåll”.\n6. Kontrollera att kontot är privat och att bara personer som barnet följer kan skicka meddelanden.\n7. Ställ in en daglig tidsgräns och ett viloläge på natten.\n\nDet här går inte att låsa: Reels och Utforska går inte att stänga av. Vanlig vägledning kan barnet avsluta själv, men du får ett meddelande.",
+        "problematiskaFunktioner": [
+          {
+            "namn": "Reels",
+            "beskrivning": "Ett flöde av korta videor utan slut, liknande TikTok. Vi har inte hittat något sätt för föräldrar i Sverige att stänga av det."
+          },
+          {
+            "namn": "Utforska",
+            "beskrivning": "En sida med rekommenderat innehåll från konton som barnet inte följer."
+          },
+          {
+            "namn": "Gillamarkeringar och följare",
+            "beskrivning": "Gör popularitet mätbar och lätt att jämföra."
+          },
+          {
+            "namn": "Tillrättalagda bilder",
+            "beskrivning": "Barnet ser andras bästa stunder och redigerade utseenden, vilket kan påverka självkänslan."
+          },
+          {
+            "namn": "Stories",
+            "beskrivning": "Inlägg som försvinner efter ett dygn. De kan skapa stress över att missa något, och barnet kan se när andra umgås utan det."
+          },
+          {
+            "namn": "Direktmeddelanden",
+            "beskrivning": "Tonårskonton begränsar vilka som kan skriva till barnet, men skyddet förutsätter att rätt ålder är angiven."
+          }
+        ]
       },
       "kallor": [
         {
@@ -300,7 +352,7 @@ export const guide: Appguide = {
         "affarsmodell": "Snapchat är gratis. Omkring 80 procent av intäkterna kommer från reklam och resten främst från abonnemang.",
         "motivering": {
           "pengar": "Merparten av intäkterna kommer från reklam, så mer tid i appen lönar sig.",
-          "dragningskraft": "Streaks skapar press att öppna appen varje dag, och ett videoflöde ligger bredvid chattarna. Vi har inte hittat något sätt för föräldrar att stänga av dem.",
+          "dragningskraft": "Streaks skapar press att öppna appen varje dag, kartan visar vad vännerna gör och ett videoflöde ligger bredvid chattarna. Vi har inte hittat något sätt för föräldrar att stänga av dem.",
           "exponering": "Användare under 18 kan bara kontaktas av vänner de har godkänt eller personer i telefonboken. Men åldern anges av barnet självt, och polisen nämner Snapchat som en vanlig första kontaktväg när gäng rekryterar unga."
         },
         "sammanfattning": "Snapchat liknar en vanlig meddelandeapp men är byggd för att barnet ska komma tillbaka varje dag. Föräldrar kan se en del, men styra ganska lite.",
@@ -313,7 +365,37 @@ export const guide: Appguide = {
           "Sätt en tidsgräns i telefonen."
         ],
         "dettaKvarstar": "Streaks, Spotlight och kartan finns kvar. Föräldrar kan se vilka barnet har kontakt med men inte vad som skrivs.",
-        "lasNerAppen": "1. Kontrollera att barnets riktiga födelseår står i Snapchat. Det styr vilka skydd som gäller.\n2. Installera Snapchat på din egen telefon och bli vän med barnet i appen.\n3. Öppna Family Center i din app och bjud in barnet. Barnet måste godkänna inbjudan.\n4. Slå på begränsningen av känsligt innehåll i Family Center.\n5. Stäng av svaren från My AI i Family Center.\n6. Gå igenom vänlistan tillsammans och ta bort alla som barnet inte känner.\n7. Sätt en tidsgräns i telefonen med Skärmtid (iPhone) eller Family Link (Android).\n\nDet här går inte att låsa: vi har inte hittat någon spärr för streaks, Spotlight eller kartan. Vill du vara säker på att slippa dem behöver du blockera hela appen."
+        "lasNerAppen": "1. Kontrollera att barnets riktiga födelseår står i Snapchat. Det styr vilka skydd som gäller.\n2. Installera Snapchat på din egen telefon och bli vän med barnet i appen.\n3. Öppna Family Center i din app och bjud in barnet. Barnet måste godkänna inbjudan.\n4. Slå på begränsningen av känsligt innehåll i Family Center.\n5. Stäng av svaren från My AI i Family Center.\n6. Gå igenom vänlistan tillsammans och ta bort alla som barnet inte känner.\n7. Öppna kartan på barnets telefon och slå på spökläge, så att ingen ser var barnet är. Barnet kan stänga av det igen.\n8. Sätt en tidsgräns i telefonen med Skärmtid (iPhone) eller Family Link (Android).\n\nDet här går inte att låsa: vi har inte hittat någon spärr för streaks, Spotlight eller kartan. Vill du vara säker på att slippa dem behöver du blockera hela appen.",
+        "problematiskaFunktioner": [
+          {
+            "namn": "Kartan (Snap Map)",
+            "beskrivning": "Visar var vänner är, om de delar sin plats. Barnet kan se att andra umgås utan det, vilket kan ge en känsla av utanförskap. Platsdelning är avstängd från början för tonåringar, men trycket från vänner att slå på den kan vara stort."
+          },
+          {
+            "namn": "Streaks",
+            "beskrivning": "Räknar hur många dagar i rad två vänner har skickat snaps. Det kan kännas som att vänskapen står på spel om man missar en dag."
+          },
+          {
+            "namn": "Bästa vänner",
+            "beskrivning": "Appen räknar ut vilka vänner barnet har mest kontakt med. Betalversionen har även haft en funktion som visar hur nära man står en vän, som planeter runt en sol. Den stängdes av som standard 2024 efter kritik om att den skapade oro hos tonåringar."
+          },
+          {
+            "namn": "Meddelanden som försvinner",
+            "beskrivning": "Det blir svårare för barnet att visa vad som har hänt vid mobbning eller kontakt med främlingar. Mottagaren kan ändå ta en skärmbild, så inget är säkert borta."
+          },
+          {
+            "namn": "Skönhetsfilter",
+            "beskrivning": "Filter som ändrar ansiktet kan påverka hur barnet ser på sitt eget utseende. Enligt NPR i oktober 2026 begränsar Snapchat dem inte för tonåringar."
+          },
+          {
+            "namn": "Spotlight",
+            "beskrivning": "Ett flöde med korta videor, liknande TikTok, bredvid chattarna."
+          },
+          {
+            "namn": "My AI",
+            "beskrivning": "En chattbot bland vännernas chattar. Föräldrar kan stänga av svaren."
+          }
+        ]
       },
       "kallor": [
         {
@@ -339,6 +421,18 @@ export const guide: Appguide = {
         {
           "titel": "EU-kommissionens granskning",
           "url": "https://digital-strategy.ec.europa.eu/en/news/commission-investigates-snapchats-compliance-child-protection-rules-under-digital-services-act"
+        },
+        {
+          "titel": "Studie om social övervakning på Snapchat och psykisk hälsa (Cyberpsychology)",
+          "url": "https://cyberpsychology.eu/article/view/33170"
+        },
+        {
+          "titel": "Snapchat stänger av vänrankning som standard (TechCrunch, 2024)",
+          "url": "https://techcrunch.com/2024/04/05/snapchat-turns-off-controversial-solar-system-feature-by-default-after-bad-press"
+        },
+        {
+          "titel": "Skönhetsfilter och tonåringar (NPR, oktober 2026)",
+          "url": "https://www.npr.org/2026/10/25/nx-s1-6011190/meta-facebook-settlement-beauty-filters-ai"
         }
       ],
       "granskning": {
@@ -395,7 +489,29 @@ export const guide: Appguide = {
           "Blockera youtube.com i webbläsaren."
         ],
         "dettaKvarstar": "Appen fortsätter att föreslå nya videor, enstaka Shorts kan dyka upp och reklamen finns kvar i gratisversionen.",
-        "lasNerAppen": "1. Skapa ett Google-konto till barnet i Family Link, med rätt födelsedatum.\n2. Öppna YouTube på din telefon och gå till Familjecenter. Välj barnet.\n3. Välj innehållsnivån ”Äldre barn” för 9–12 år.\n4. Öppna Tidshantering och sätt den dagliga gränsen för Shorts till noll minuter.\n5. Slå på ”Inaktivera automatisk uppspelning och automatisk scrollning”.\n6. Blockera youtube.com i barnets webbläsare, annars går Shorts att nå den vägen.\n7. Kontrollera på barnets telefon att det är inloggat på rätt konto och att Shorts-flödet är stängt.\n\nGäller barn under 13 år. En tonåring kan själv avsluta övervakningen."
+        "lasNerAppen": "1. Skapa ett Google-konto till barnet i Family Link, med rätt födelsedatum.\n2. Öppna YouTube på din telefon och gå till Familjecenter. Välj barnet.\n3. Välj innehållsnivån ”Äldre barn” för 9–12 år.\n4. Öppna Tidshantering och sätt den dagliga gränsen för Shorts till noll minuter.\n5. Slå på ”Inaktivera automatisk uppspelning och automatisk scrollning”.\n6. Blockera youtube.com i barnets webbläsare, annars går Shorts att nå den vägen.\n7. Kontrollera på barnets telefon att det är inloggat på rätt konto och att Shorts-flödet är stängt.\n\nGäller barn under 13 år. En tonåring kan själv avsluta övervakningen.",
+        "problematiskaFunktioner": [
+          {
+            "namn": "Shorts",
+            "beskrivning": "Ett flöde av korta klipp utan slut. För barn under 13 kan föräldern sätta gränsen till noll, men enstaka klipp kan ändå synas i sökningar och på startsidan."
+          },
+          {
+            "namn": "Automatisk uppspelning",
+            "beskrivning": "Nästa video startar av sig själv. Föräldern kan låsa funktionen för övervakade konton."
+          },
+          {
+            "namn": "Rekommendationer",
+            "beskrivning": "Startsidan och förslagen bredvid videon lockar vidare till nästa. De går inte att stänga av helt för barnet."
+          },
+          {
+            "namn": "Reklam och dold marknadsföring",
+            "beskrivning": "Utöver vanliga annonser gör många profiler reklam i sina egna videor. Det kan vara svårt för barn att skilja den från resten."
+          },
+          {
+            "namn": "Starka band till profiler",
+            "beskrivning": "Barnet kan uppleva en youtubare som en vän och påverkas mycket av vad personen säger och säljer."
+          }
+        ]
       },
       "kallor": [
         {
@@ -665,7 +781,37 @@ export const guide: Appguide = {
           "Undvik presentkort, eftersom de inte omfattas av utgiftsgränsen."
         ],
         "dettaKvarstar": "Belöningar, tidsbegränsade erbjudanden och köp av slumpmässigt innehåll finns kvar i många spel. För 13–15-åringar har föräldrar färre kontroller.",
-        "lasNerAppen": "1. Skapa ett eget Roblox-konto och koppla det till barnets som förälder.\n2. Kontrollera att barnets ålder är rätt. Rätta den om ålderskontrollen har gissat fel.\n3. Stäng av chatten i föräldrakontrollerna.\n4. Sänk gränsen för vilket innehåll som är tillåtet och blockera spel som du inte vill ha.\n5. Sätt en utgiftsgräns och en daglig tidsgräns.\n6. Gå igenom vänlistan och blockera personer som barnet inte känner.\n7. Kräv godkännande för köp i telefonen också.\n\nDet här går inte att låsa: dagliga belöningar och spelrekommendationer. Presentkort omfattas inte av utgiftsgränsen. För 13–15-åringar kan du styra chatten och blockera spel, men inte sätta utgiftsgräns eller blockera vänner."
+        "lasNerAppen": "1. Skapa ett eget Roblox-konto och koppla det till barnets som förälder.\n2. Kontrollera att barnets ålder är rätt. Rätta den om ålderskontrollen har gissat fel.\n3. Stäng av chatten i föräldrakontrollerna.\n4. Sänk gränsen för vilket innehåll som är tillåtet och blockera spel som du inte vill ha.\n5. Sätt en utgiftsgräns och en daglig tidsgräns.\n6. Gå igenom vänlistan och blockera personer som barnet inte känner.\n7. Kräv godkännande för köp i telefonen också.\n\nDet här går inte att låsa: dagliga belöningar och spelrekommendationer. Presentkort omfattas inte av utgiftsgränsen. För 13–15-åringar kan du styra chatten och blockera spel, men inte sätta utgiftsgräns eller blockera vänner.",
+        "problematiskaFunktioner": [
+          {
+            "namn": "Robux",
+            "beskrivning": "Riktiga pengar växlas till en låtsasvaluta. Då blir det svårare för barnet att förstå vad något faktiskt kostar."
+          },
+          {
+            "namn": "Slumpmässiga köp",
+            "beskrivning": "I vissa spel köper man något utan att veta vad man får. Det påminner om spel om pengar. Vi har inte hittat någon särskild spärr för det."
+          },
+          {
+            "namn": "Dagliga belöningar",
+            "beskrivning": "Många spel belönar barnet för att logga in varje dag eller spela länge."
+          },
+          {
+            "namn": "Tidsbegränsade erbjudanden",
+            "beskrivning": "Föremål som snart försvinner skapar stress att köpa nu."
+          },
+          {
+            "namn": "Figurens utseende",
+            "beskrivning": "Kläder och föremål till figuren kostar ofta Robux. Barn med en enkel figur kan känna sig utanför."
+          },
+          {
+            "namn": "Chatt med andra",
+            "beskrivning": "Barn på 9–12 år kan som standard chatta med närliggande åldersgrupper, upp till 15 år. Föräldern kan stänga av chatten."
+          },
+          {
+            "namn": "Spel av ojämn kvalitet",
+            "beskrivning": "Spelen görs av användarna själva. Titta på varje spel för sig, eftersom ett tryggt spel inte säger något om nästa."
+          }
+        ]
       },
       "kallor": [
         {

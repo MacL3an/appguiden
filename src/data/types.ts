@@ -37,6 +37,7 @@ export type App = {
     omAppen: string;
     affarsmodell: string;
     motivering: Record<KriteriumId, string>;
+    problematiskaFunktioner?: { namn: string; beskrivning: string }[];
     sammanfattning: string;
     gorSaHar: string[];
     dettaKvarstar: string;

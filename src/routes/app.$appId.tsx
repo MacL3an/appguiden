@@ -116,6 +116,19 @@ function AppSida() {
         </div>
       </Sektion>
 
+      {app.detaljer.problematiskaFunktioner?.length ? (
+        <Sektion rubrik="Funktioner att känna till">
+          <dl className="space-y-4">
+            {app.detaljer.problematiskaFunktioner.map((funktion) => (
+              <div key={funktion.namn}>
+                <dt className="text-lg font-semibold">{funktion.namn}</dt>
+                <dd className="mt-1 leading-relaxed">{funktion.beskrivning}</dd>
+              </div>
+            ))}
+          </dl>
+        </Sektion>
+      ) : null}
+
       <Sektion rubrik="Om appen">
         <p className="leading-relaxed">{app.detaljer.omAppen}</p>
       </Sektion>
