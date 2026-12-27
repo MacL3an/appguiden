@@ -42,3 +42,16 @@ describe("filter", () => {
     expect(filtreraAppar(guide.appar, { q: "finns-inte-xyz" })).toEqual([]);
   });
 });
+
+
+describe("uppdaterad betalmodell", () => {
+  it("ger Minecraft noll pengapoäng för direktköp och grönt alternativ", () => {
+    const betyg = app("minecraft").betyg;
+    expect(betyg.somInstallerad.pengar).toBe(0);
+    expect(betyg.somInstallerad.summa).toBe(3);
+    expect(betyg.medBastaInstallningar.pengar).toBe(0);
+    expect(betyg.medBastaInstallningar.summa).toBe(1);
+    expect(betyg.alternativ?.summa).toBe(2);
+    expect(betyg.alternativ?.niva).toBe("gron");
+  });
+});

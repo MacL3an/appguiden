@@ -35,6 +35,7 @@ function SaGraderarVi() {
             <div key={k.id} className="rounded-2xl border bg-card p-5">
               <h3 className="text-lg font-semibold">{k.namn}</h3>
               <p className="text-muted-foreground">{k.fraga}</p>
+              {k.forklaring ? <p className="mt-3 leading-relaxed">{k.forklaring}</p> : null}
               <ul className="mt-4 divide-y">
                 {k.skala.map((s) => (
                   <li

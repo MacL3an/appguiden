@@ -8,6 +8,7 @@ export type Kriterium = {
   id: KriteriumId;
   namn: string;
   fraga: string;
+  forklaring?: string;
   skala: { poang: number; beskrivning: string }[];
 };
 

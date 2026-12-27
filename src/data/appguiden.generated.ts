@@ -2,7 +2,7 @@
 import type { Appguide } from "./types";
 
 export const guide: Appguide = {
-  "version": "0.4",
+  "version": "0.5",
   "sprak": "sv",
   "uppdaterad": "2026-12-27",
   "webbplats": {
@@ -20,11 +20,11 @@ export const guide: Appguide = {
         "skala": [
           {
             "poang": 0,
-            "beskrivning": "Ingen reklam och inget säljtryck"
+            "beskrivning": "Du betalar direkt för appen, eller så är den gratis utan reklam. Inget säljtryck"
           },
           {
             "poang": 1,
-            "beskrivning": "Betald app, eller reklam och köp vid sidan av"
+            "beskrivning": "Gratisversion med reklam, eller extra köp, vid sidan av huvudfunktionen"
           },
           {
             "poang": 2,
@@ -34,7 +34,8 @@ export const guide: Appguide = {
             "poang": 3,
             "beskrivning": "Säljer uppmärksamhet: mer tid ger mer pengar"
           }
-        ]
+        ],
+        "forklaring": "Att betala direkt för en app, som engångsköp eller abonnemang, är en rimlig affärsmodell och ger inga poäng. Poäng ges när appen tjänar mer ju mer barnet använder den, eller när den försöker få barnet att göra köp i appen."
       },
       {
         "id": "dragningskraft",
@@ -581,7 +582,7 @@ export const guide: Appguide = {
         "omAppen": "Discord består av grupper som kallas servrar. En server kan vara fem klasskamrater eller tusentals okända. Man skriver, pratar och delar skärm, ofta medan man spelar.",
         "affarsmodell": "Grundversionen är gratis. Discord säljer abonnemanget Nitro och digitala föremål i en butik, och visar sponsrade uppdrag.",
         "motivering": {
-          "pengar": "Abonnemang är en viktig inkomst, och reklamen ligger vid sidan av.",
+          "pengar": "Abonnemang är en viktig inkomst, vilket är bra. Poängen kommer av sponsrade uppdrag och köp vid sidan av.",
           "dragningskraft": "Discord är uppbyggt kring samtal, inte kring ett oändligt flöde som väljs ut av en algoritm. Notiser, olästa meddelanden och sponsrade uppdrag med belöningar är milda knuffar.",
           "exponering": "På öppna servrar möter barnet okända människor. Föräldrar kan styra vissa inställningar, men tonåringen kan när som helst koppla bort föräldern. Därför ger kontrollerna ingen bättre poäng."
         },
@@ -918,7 +919,7 @@ export const guide: Appguide = {
         "omAppen": "ChatGPT svarar på frågor, förklarar skoluppgifter, skriver texter och skapar bilder. Den låter säker även när den har fel. Vissa unga använder den också för att prata om känslor.",
         "affarsmodell": "Grundversionen är gratis och kan visa reklam. OpenAI säljer också abonnemang. Enligt OpenAI visas ingen reklam för konton som har identifierats som tillhörande någon under 18.",
         "motivering": {
-          "pengar": "Abonnemang är en viktig inkomst.",
+          "pengar": "Abonnemang är en viktig inkomst, vilket är bra. Poängen kommer av att gratisversionen kan visa reklam för vuxna.",
           "dragningskraft": "Det finns inget flöde, men appen är alltid tillgänglig och lätt att fastna i ett samtal med.",
           "exponering": "Svaren kan vara felaktiga eller olämpliga, och barnet kan börja lita på AI:n som på en vän. Tonåringen kan själv koppla bort föräldern, så kontrollerna ger inget poängavdrag."
         },
@@ -986,7 +987,7 @@ export const guide: Appguide = {
         "omAppen": "Duolingo lär ut språk genom korta övningar som känns som ett spel. Barnet samlar poäng, tävlar i topplistor och håller en streak vid liv genom att öva varje dag.",
         "affarsmodell": "Grundversionen är gratis. Omkring 87 procent av intäkterna kommer från abonnemang och 7 procent från reklam.",
         "motivering": {
-          "pengar": "Abonnemang står för merparten av intäkterna.",
+          "pengar": "Abonnemang står för merparten av intäkterna, vilket är bra. Poängen kommer av att gratisversionen har reklam och köp.",
           "dragningskraft": "Streaks, topplistor och påminnelser är starka krokar, även om syftet är att barnet ska lära sig något.",
           "exponering": "Andra kan följa barnet, men i ett barnkonto går det inte att skriva fritt till varandra. Sociala funktioner kan stängas av, och då krävs en förälders tillåtelse för att slå på dem igen."
         },
@@ -1023,34 +1024,34 @@ export const guide: Appguide = {
       "kortBeskrivning": "Ett kreativt byggspel utan slut, bäst ensam eller med vänner man känner.",
       "betyg": {
         "somInstallerad": {
-          "pengar": 1,
+          "pengar": 0,
           "dragningskraft": 1,
           "exponering": 2,
-          "summa": 4,
+          "summa": 3,
           "niva": "gul"
         },
         "medBastaInstallningar": {
-          "pengar": 1,
+          "pengar": 0,
           "dragningskraft": 1,
           "exponering": 0,
-          "summa": 2,
+          "summa": 1,
           "niva": "gron"
         },
         "alternativ": {
           "namn": "Med flerspelarläge för vänner",
-          "beskrivning": "Om du tillåter spel med vänner ökar risken lite, och betyget blir gult.",
-          "pengar": 1,
+          "beskrivning": "Om du tillåter spel med vänner ökar risken lite, men appen är fortfarande grön.",
+          "pengar": 0,
           "dragningskraft": 1,
           "exponering": 1,
-          "summa": 3,
-          "niva": "gul"
+          "summa": 2,
+          "niva": "gron"
         }
       },
       "detaljer": {
         "omAppen": "I Minecraft bygger man, utforskar och överlever i en värld av block. Det går att spela ensam, med vänner eller på öppna servrar med okända. Spelet uppmuntrar kreativitet och samarbete.",
         "affarsmodell": "Man köper spelet en gång. Microsoft tjänar också pengar på extra innehåll i butiken Marketplace och på abonnemanget Realms, som ger en egen server.",
         "motivering": {
-          "pengar": "Spelet är betalt, och de extra köpen ligger vid sidan av.",
+          "pengar": "Man betalar direkt för spelet, vilket är en rimlig affärsmodell. Det finns extra innehåll att köpa, men spelet fungerar fullt ut utan det.",
           "dragningskraft": "Det är lätt att vilja bygga lite till, men spelet pressar inte barnet att komma tillbaka varje dag.",
           "exponering": "Öppna servrar innebär chatt med okända. Utan flerspelarläge försvinner den risken."
         },
@@ -1113,7 +1114,7 @@ export const guide: Appguide = {
         "omAppen": "Spotify har musik, poddar och ljudböcker. Appen innehåller även videor och rekommenderar nytt utifrån vad man lyssnar på.",
         "affarsmodell": "Omkring 90 procent av intäkterna kommer från abonnemang och resten från reklam.",
         "motivering": {
-          "pengar": "Abonnemang är den viktigaste inkomsten.",
+          "pengar": "Abonnemang är den viktigaste inkomsten, vilket är bra. Poängen kommer av att gratisversionen har reklam.",
           "dragningskraft": "Appen har rullande videor bredvid musiken. I ett hanterat konto är video avstängt från början.",
           "exponering": "Viss musik och vissa poddar passar inte barn. I ett hanterat konto är grovt språk bortfiltrerat, och poddar och meddelanden saknas."
         },
