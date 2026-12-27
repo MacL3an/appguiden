@@ -1,11 +1,15 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+
 import type { GuideAvsnitt, TelefonPlattform } from "@/data/types";
 import { formateraDatum, guide } from "@/lib/guide";
 
 const telefon = guide.telefonguide;
 
 export const Route = createFileRoute("/las-ner-telefonen")({
+  validateSearch: (search: Record<string, unknown>): { telefon?: string } =>
+    typeof search["telefon"] === "string" ? { telefon: search["telefon"] } : {},
   head: () => {
     const title = `${telefon.titel} | ${guide.webbplats.arbetsnamn}`;
     return {
@@ -23,13 +27,14 @@ export const Route = createFileRoute("/las-ner-telefonen")({
 });
 
 function TelefonGuideSida() {
+  const search = Route.useSearch();
+  const navigate = Route.useNavigate();
+  const valdTelefon = search.telefon === "android" ? "android" : "iphone";
   return (
     <article className="mx-auto max-w-3xl px-4 py-10 sm:py-14">
       <h1 className="text-3xl font-semibold sm:text-4xl">{telefon.titel}</h1>
       <p className="mt-4 text-lg leading-relaxed text-muted-foreground">{telefon.ingress}</p>
       <nav aria-label="På denna sida" className="mt-6 flex flex-wrap gap-3 text-sm font-medium text-primary">
-        <a href="#iphone" className="underline underline-offset-4">{telefon.iphone.titel}</a>
-        <a href="#android" className="underline underline-offset-4">{telefon.android.titel}</a>
         <a href="#dns" className="underline underline-offset-4">{telefon.dns.titel}</a>
       </nav>
 
@@ -40,8 +45,20 @@ function TelefonGuideSida() {
         </ul>
       </section>
 
-      <Plattform id="iphone" plattform={telefon.iphone} />
-      <Plattform id="android" plattform={telefon.android} />
+      <Tabs
+        value={valdTelefon}
+        onValueChange={(value) => {
+          void navigate({ to: ".", replace: true, resetScroll: false, search: { telefon: value } });
+        }}
+        className="mt-8"
+      >
+        <TabsList aria-label="Välj telefon" className="grid h-12 w-full grid-cols-2">
+          <TabsTrigger value="iphone" className="h-full text-base">{telefon.iphone.titel}</TabsTrigger>
+          <TabsTrigger value="android" className="h-full text-base">{telefon.android.titel}</TabsTrigger>
+        </TabsList>
+        <TabsContent value="iphone"><Plattform id="iphone" plattform={telefon.iphone} /></TabsContent>
+        <TabsContent value="android"><Plattform id="android" plattform={telefon.android} /></TabsContent>
+      </Tabs>
 
       <section id="dns" className="mt-12 scroll-mt-6">
         <h2 className="text-2xl font-semibold">{telefon.dns.titel}</h2>
@@ -82,7 +99,7 @@ function TelefonGuideSida() {
 
 function Plattform({ id, plattform }: { id: string; plattform: TelefonPlattform }) {
   return (
-    <section id={id} className="mt-12 scroll-mt-6">
+    <section id={id} className="mt-6 scroll-mt-6">
       <h2 className="text-2xl font-semibold">{plattform.titel}</h2>
       <p className="mt-3 leading-relaxed text-muted-foreground">{plattform.version}</p>
       <Avsnitt avsnitt={plattform.avsnitt} />
