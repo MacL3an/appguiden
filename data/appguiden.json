@@ -1007,6 +1007,292 @@
       "logga": "/__l5e/assets-v1/65a25d68-a282-4d05-97e8-b85d2041e1cc/brawl-stars.png"
     },
     {
+      "id": "star-stable",
+      "namn": "Star Stable",
+      "kategori": "Spel",
+      "aldersgrans": "PEGI 12 på Google Play i Sverige; 9+ i App Store",
+      "kortBeskrivning": "Ett svenskt hästspel på nätet, med medlemskap, köp i spelet och chatt.",
+      "betyg": {
+        "somInstallerad": {
+          "pengar": 2,
+          "dragningskraft": 2,
+          "exponering": 2,
+          "summa": 6,
+          "niva": "orange"
+        },
+        "medBastaInstallningar": {
+          "pengar": 2,
+          "dragningskraft": 2,
+          "exponering": 1,
+          "summa": 5,
+          "niva": "orange"
+        }
+      },
+      "detaljer": {
+        "omAppen": "I Star Stable rider man, tar hand om hästar och löser uppdrag i en stor värld tillsammans med andra spelare. Spelet görs av ett svenskt företag och finns för dator, iPhone och Android.",
+        "affarsmodell": "Början av spelet är gratis. För att komma vidare behövs medlemskapet Star Rider, som köps för en period eller som en engångsbetalning. Hästar, kläder och annat köps med valutan Star Coins, som också säljs för riktiga pengar.",
+        "motivering": {
+          "pengar": "Medlemskapet är en rimlig affärsmodell, men spelet säljer också Star Coins. EU:s konsumentmyndigheter kritiserade 2025 bland annat köpuppmaningar riktade till barn och otydlig information om valutan. Engångsbetalningen tar inte bort köpen.",
+          "dragningskraft": "Dagliga uppdrag, säsonger och hästar som bara säljs en kort tid lockar barnet tillbaka.",
+          "exponering": "Barnet kan chatta med okända. Chatten är bara text, och den filtreras och övervakas. En förälder kan be kundtjänst att stänga av den, men barnet möter fortfarande andra spelare."
+        },
+        "sammanfattning": "Ett fint hästspel i grunden, men med ständiga erbjudanden om nya hästar och kläder. Star Stable är orange även när chatten är avstängd.",
+        "gorSaHar": [
+          "Skapa kontot tillsammans, med barnets riktiga ålder och din e-postadress.",
+          "Be kundtjänst att stänga av chatten.",
+          "Spärra köp i telefonen och spara inget kort på webbplatsen.",
+          "Kom överens i förväg om vad spelet får kosta.",
+          "Visa barnet hur man ignorerar och anmäler andra spelare."
+        ],
+        "dettaKvarstar": "Tidsbegränsade erbjudanden, dagliga uppdrag och pressen att ha rätt häst finns kvar. Vi har inte hittat någon föräldraspärr för köp i själva spelet.",
+        "lasNerAppen": "1. Skapa kontot med barnets riktiga ålder och din e-postadress som förälder. Tills du har godkänt kontot är chatten och köp av Star Coins låsta. Utan godkännande tas kontot bort efter 90 dagar.\n2. Kontakta Star Stables kundtjänst från kontots e-postadress och be dem stänga av chatten permanent. Vänta på svar innan barnet börjar spela.\n3. iPhone: stäng av köp inuti appar i Skärmtid, eller slå på Be om att få köpa.\n4. Android: kräv godkännande för alla köp i Family Link.\n5. Spara inget kort på Star Stables webbplats. Spärrarna i telefonen gäller inte köp där.\n6. Ett medlemskap för en period förnyas automatiskt. Säg upp det i tid, eller välj engångsbetalningen.\n\nDet här går inte att låsa: erbjudandena och de dagliga uppdragen. Barnet kan själv ändra inställningarna för inbjudningar från andra.",
+        "problematiskaFunktioner": [
+          {
+            "namn": "Erbjudanden som försvinner",
+            "beskrivning": "Vissa hästar, kläder och husdjur säljs bara under en kort tid. Det kan få barnet att känna att det måste köpa nu."
+          },
+          {
+            "namn": "Star Coins",
+            "beskrivning": "Spelets egen valuta gör det svårare att se vad något kostar i kronor."
+          },
+          {
+            "namn": "Dagliga uppdrag och kalendrar",
+            "beskrivning": "Nya uppdrag och gåvor ger barnet skäl att logga in ofta."
+          },
+          {
+            "namn": "Chatt med andra",
+            "beskrivning": "Barnet kan skriva med spelare det inte känner. Chatten har filter och moderatorer, men inget filter stoppar allt."
+          }
+        ]
+      },
+      "kallor": [
+        {
+          "titel": "Star Stables information till föräldrar",
+          "url": "https://www.starstable.com/en/parents"
+        },
+        {
+          "titel": "Star Stable om säkerhet på nätet",
+          "url": "https://www.starstable.com/parents/onlinesafety"
+        },
+        {
+          "titel": "Star Stables integritetspolicy",
+          "url": "https://www.starstable.com/en/privacy"
+        },
+        {
+          "titel": "Star Stable om att stänga av chatten",
+          "url": "https://help.starstable.com/hc/en-us/articles/360001405879-Can-I-deactivate-the-chat-for-my-child"
+        },
+        {
+          "titel": "EU-kommissionen om samordnade granskningar",
+          "url": "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions/social-media-online-games-and-search-engines_en"
+        },
+        {
+          "titel": "Star Stable på Google Play i Sverige",
+          "url": "https://play.google.com/store/apps/details?id=com.starstable.ssom&hl=sv&gl=SE"
+        },
+        {
+          "titel": "Star Stable i svenska App Store",
+          "url": "https://apps.apple.com/se/app/star-stable-online-horse-game/id1445695988"
+        }
+      ],
+      "granskning": {
+        "status": "utkast",
+        "senastKontrollerad": "2026-12-27",
+        "attKontrolleraForePublicering": [
+          "Hjälpsidan om att stänga av chatten är bara läst som sökutdrag: läs den och testa",
+          "Om mobilversionen visar reklam (källorna säger emot varandra)",
+          "Vad som har ändrats efter EU-granskningen 2025",
+          "Vilken ålder som kräver förälders godkännande i Sverige"
+        ]
+      }
+    },
+    {
+      "id": "ea-sports-fc",
+      "namn": "EA Sports FC",
+      "kategori": "Spel",
+      "aldersgrans": "PEGI 16 (FC 27)",
+      "kortBeskrivning": "Fotbollsspelet som tidigare hette FIFA. Kostar pengar, men säljer också spelarpaket med slumpat innehåll.",
+      "betyg": {
+        "somInstallerad": {
+          "pengar": 2,
+          "dragningskraft": 2,
+          "exponering": 2,
+          "summa": 6,
+          "niva": "orange"
+        },
+        "medBastaInstallningar": {
+          "pengar": 2,
+          "dragningskraft": 2,
+          "exponering": 1,
+          "summa": 5,
+          "niva": "orange"
+        }
+      },
+      "detaljer": {
+        "omAppen": "EA Sports FC är ett fotbollsspel för tv-spelskonsol och dator, med riktiga lag och spelare. Det går att spela ensam, med vänner i soffan eller mot andra på nätet. I läget Ultimate Team bygger man ett eget lag av spelarkort. Betyget gäller FC 27, inte den separata mobilappen FC Mobile.",
+        "affarsmodell": "Man köper spelet, men det säljer också valutan FC Points. Den används till bland annat säsongspass och paket med slumpade spelarkort. Löpande tjänster och köp stod för 71 procent av EA:s totala intäkter räkenskapsåret 2026. Siffran gäller hela företaget.",
+        "motivering": {
+          "pengar": "Spelet kostar pengar men försöker ändå få spelaren att köpa mer. Enligt PEGI finns ingen gräns för hur många slumpade paket man kan köpa.",
+          "dragningskraft": "Dagliga och veckovisa uppdrag, säsonger och belöningar som försvinner lockar spelaren tillbaka.",
+          "exponering": "Barnet kan möta och prata med okända på nätet. I konsolens föräldrakontroller kan du låsa kommunikationen."
+        },
+        "sammanfattning": "Själva fotbollen är oskyldig, men Ultimate Team bygger på slumpade paket. Därför har FC 27 åldersmärkningen PEGI 16, och spelet är orange trots att man betalar för det.",
+        "gorSaHar": [
+          "Tänk på att FC 27 är märkt PEGI 16.",
+          "Låt barnet spela på ett eget barnkonto, inte på ditt.",
+          "Sätt utgiftsgränsen i konsolen till noll.",
+          "Stäng av chatt med okända.",
+          "Håll er till Avspark och Karriär, och undvik Ultimate Team."
+        ],
+        "dettaKvarstar": "Uppdrag, säsonger och slumpade paket finns kvar i spelet. Vi har inte hittat någon föräldraspärr för enbart Ultimate Team.",
+        "lasNerAppen": "1. Skapa ett barnkonto i konsolen och hos EA, med barnets riktiga födelsedatum.\n2. PlayStation: öppna föräldrakontrollerna, sätt utgiftsgränsen till noll och begränsa kommunikationen.\n3. Xbox: kräv godkännande för köp och blockera kommunikation och flerspelarläge.\n4. Nintendo Switch: begränsa kommunikationen med PIN-kod och spärra köp genom ditt eget Nintendo-konto.\n5. Spara inget kort i konsolen och undvik presentkort. Pengar som redan finns på kontot kan gå att använda.\n6. Sätt konsolens åldersgräns efter barnets ålder. Då bör FC 27 blockeras, och du får själv välja om du vill göra ett undantag.\n7. Testa att köp och Ultimate Team verkligen är stängda på barnets konto.\n\nDet här går inte att låsa: uppdragen och säsongerna. Spelets eget verktyg Playtime kan sätta gränser för matcher och paket, men lita inte på det som spärr eftersom barnet kan ändra gränserna.",
+        "problematiskaFunktioner": [
+          {
+            "namn": "Slumpade spelarpaket",
+            "beskrivning": "Man betalar utan att veta vad man får. Det påminner om spel om pengar, och chansen till en riktigt bra spelare är ofta liten."
+          },
+          {
+            "namn": "Ultimate Team",
+            "beskrivning": "Laget går att förbättra i det oändliga, och den som betalar kan komma framåt snabbare."
+          },
+          {
+            "namn": "Uppdrag och säsonger",
+            "beskrivning": "Belöningar som försvinner gör det svårt att ta en paus."
+          },
+          {
+            "namn": "FC Points",
+            "beskrivning": "Spelets egen valuta gör det svårare att se vad ett paket kostar i kronor."
+          }
+        ]
+      },
+      "kallor": [
+        {
+          "titel": "PEGI om EA Sports FC 27",
+          "url": "https://pegi.info/search-pegi?id=112817"
+        },
+        {
+          "titel": "PEGI om nya åldersgränser för slumpade köp",
+          "url": "https://pegi.info/news/pegi-updates-age-ratings-existing-games-paid-random-items"
+        },
+        {
+          "titel": "EA Sports FC i svenska PlayStation Store",
+          "url": "https://www.playstation.com/sv-se/games/ea-sports-fc/"
+        },
+        {
+          "titel": "EA:s årsredovisning 2026",
+          "url": "https://www.boardroomalpha.com/sec/ea-10-k-2026-05-11-0001628280-26-033617"
+        },
+        {
+          "titel": "PlayStation om föräldrakontroller",
+          "url": "https://www.playstation.com/sv-se/support/account/ps5-parental-controls-spending-limits/"
+        },
+        {
+          "titel": "Guide till föräldrakontroller på Xbox (ESRB)",
+          "url": "https://www.esrb.org/tools-for-parents/parental-controls/xbox/"
+        },
+        {
+          "titel": "EA om Playtime",
+          "url": "https://help.ea.com/en/help/ea-sports-fc/fc-playtime-controls/"
+        }
+      ],
+      "granskning": {
+        "status": "utkast",
+        "senastKontrollerad": "2026-12-27",
+        "attKontrolleraForePublicering": [
+          "Om barnkonton under 13 år är spärrade från Ultimate Team och nätspel i FC 27. Då kan betyget bli bättre",
+          "EA:s hjälpsidor är bara lästa som sökutdrag",
+          "Svenska namn på spellägena (Avspark, Karriär)",
+          "Om Karriär och Avspark är fria från uppdrag och erbjudanden"
+        ]
+      }
+    },
+    {
+      "id": "mario-kart",
+      "namn": "Mario Kart",
+      "kategori": "Spel",
+      "aldersgrans": "PEGI 3",
+      "kortBeskrivning": "Ett klassiskt racingspel som man köper en gång och gärna spelar tillsammans i soffan.",
+      "betyg": {
+        "somInstallerad": {
+          "pengar": 0,
+          "dragningskraft": 1,
+          "exponering": 1,
+          "summa": 2,
+          "niva": "gron"
+        },
+        "medBastaInstallningar": {
+          "pengar": 0,
+          "dragningskraft": 0,
+          "exponering": 0,
+          "summa": 0,
+          "niva": "gron"
+        }
+      },
+      "detaljer": {
+        "omAppen": "I Mario Kart kör man gokart mot varandra med figurer från Nintendos spel. Det går att spela ensam, med familj och vänner i samma rum eller mot andra på nätet. Betyget gäller Mario Kart World till Nintendo Switch 2 och Mario Kart 8 Deluxe till Nintendo Switch.",
+        "affarsmodell": "Man köper spelet en gång. Till Mario Kart 8 Deluxe finns extra banor att köpa. För att spela på nätet krävs abonnemanget Nintendo Switch Online.",
+        "motivering": {
+          "pengar": "Man betalar direkt för spelet. Vi har inte hittat några köp i Mario Kart World, och de extra banorna till Mario Kart 8 Deluxe är ett vanligt tillägg som spelet klarar sig utan.",
+          "dragningskraft": "Ibland ordnas tävlingar på nätet under en kort tid. Utan spel på nätet finns inga sådana krokar, och vi har inte hittat några dagliga belöningar eller streaks i Mario Kart World.",
+          "exponering": "På nätet kan barnet köra mot okända, men möjligheterna att prata är små. Utan Nintendo Switch Online går det inte att spela på nätet, och då försvinner risken."
+        },
+        "sammanfattning": "Ett bra exempel på ett klassiskt tv-spel: du betalar en gång, och sedan försöker spelet inte sälja mer eller locka barnet tillbaka varje dag.",
+        "gorSaHar": [
+          "Spela gärna tillsammans i soffan.",
+          "Vänta med Nintendo Switch Online om barnet inte ska spela på nätet.",
+          "Skapa ett barnkonto i din Nintendo-familjegrupp.",
+          "Ställ in speltid i Nintendos app för föräldrakontroll."
+        ],
+        "dettaKvarstar": "Betyget med bästa inställningar gäller utan spel på nätet. Även ett bra spel är skärmtid, så bestäm gärna i förväg hur många lopp det blir.",
+        "lasNerAppen": "1. Skapa ett barnkonto till barnet i din familjegrupp hos Nintendo.\n2. Installera Nintendos app för föräldrakontroll på din telefon och koppla den till konsolen. Välj en PIN-kod som barnet inte känner till.\n3. Begränsa kommunikationen med andra. Inställningen gäller alla som använder konsolen.\n4. Ställ in speltid och läggdags, och välj att spelet ska pausas när tiden är slut. Annars får barnet bara en påminnelse.\n5. Nintendo Switch 2: låt GameChat vara avstängt, eller godkänn bara vänner som ni känner.\n6. Spärra köp för barnet i ditt eget Nintendo-konto.\n7. Skaffa inte Nintendo Switch Online om barnet inte ska spela på nätet. Vi har inte hittat någon egen spärr för att köra mot okända.",
+        "problematiskaFunktioner": [
+          {
+            "namn": "Lopp mot okända",
+            "beskrivning": "Med Nintendo Switch Online kan barnet köra mot spelare från hela världen. Välj läget för vänner om ni vill spela på nätet."
+          },
+          {
+            "namn": "GameChat",
+            "beskrivning": "På Nintendo Switch 2 kan man prata och visa video med vänner. För barn under 16 år krävs en förälders godkännande."
+          }
+        ]
+      },
+      "kallor": [
+        {
+          "titel": "Mario Kart World hos Nintendo",
+          "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Mario-Kart-World-2790000.html"
+        },
+        {
+          "titel": "Mario Kart 8 Deluxe hos Nintendo",
+          "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Mario-Kart-8-Deluxe-1173281.html"
+        },
+        {
+          "titel": "Föräldraguide till Mario Kart World (ESRB)",
+          "url": "https://www.esrb.org/blog/a-parents-guide-to-mario-kart-world/"
+        },
+        {
+          "titel": "Nintendo om spel på nätet i Mario Kart World",
+          "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68610"
+        },
+        {
+          "titel": "Nintendo om föräldrakontroller",
+          "url": "https://www.nintendo.com/en-gb/Support/Parental-Controls/Parental-Controls-for-Nintendo-Switch-2-and-Nintendo-Switch-Overview-FAQ-1494768.html"
+        },
+        {
+          "titel": "Nintendo om GameChat",
+          "url": "https://www.nintendo.com/en-gb/Hardware/Nintendo-Switch-2/GameChat/GameChat-2785625.html"
+        }
+      ],
+      "granskning": {
+        "status": "kallkontrollerad",
+        "senastKontrollerad": "2026-12-27",
+        "attKontrolleraForePublicering": [
+          "Om spel mot okända går att spärra i föräldrakontrollerna",
+          "Krokar i Mario Kart 8 Deluxe är inte särskilt kontrollerade",
+          "Svenska menynamn i Nintendos app"
+        ]
+      }
+    },
+    {
       "id": "whatsapp",
       "namn": "WhatsApp",
       "kategori": "Meddelanden",
@@ -1221,9 +1507,9 @@
         },
         "medBastaInstallningar": {
           "pengar": 0,
-          "dragningskraft": 1,
+          "dragningskraft": 0,
           "exponering": 0,
-          "summa": 1,
+          "summa": 0,
           "niva": "gron"
         }
       },
@@ -1232,7 +1518,7 @@
         "affarsmodell": "Man köper spelet en gång. Microsoft tjänar också pengar på extra innehåll i butiken Marketplace och på abonnemanget Realms, som ger en egen server.",
         "motivering": {
           "pengar": "Man betalar direkt för spelet, vilket är en rimlig affärsmodell. Det finns extra innehåll att köpa, men spelet fungerar fullt ut utan det.",
-          "dragningskraft": "Det är lätt att vilja bygga lite till, men spelet pressar inte barnet att komma tillbaka varje dag.",
+          "dragningskraft": "Själva spelet pressar inte barnet att komma tillbaka varje dag. Öppna servrar kan ha egna belöningar som lockar, men de försvinner utan flerspelarläge.",
           "exponering": "Öppna servrar innebär chatt med okända. Utan flerspelarläge försvinner den risken."
         },
         "sammanfattning": "Ett av de bästa spelen för barn, så länge du har koll på vilka de spelar med.",

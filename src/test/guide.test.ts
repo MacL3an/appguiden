@@ -29,6 +29,7 @@ describe("besökardata", () => {
 describe("filter", () => {
   it("filtrerar på färgen för Som installerad och på kategori", () => {
     expect(filtreraAppar(guide.appar, { farg: "gron" }).map((a) => a.id)).toEqual([
+      "mario-kart",
       "signal",
       "svt-barn",
     ]);
@@ -50,6 +51,6 @@ describe("uppdaterad betalmodell", () => {
     expect(betyg.somInstallerad.pengar).toBe(0);
     expect(betyg.somInstallerad.summa).toBe(3);
     expect(betyg.medBastaInstallningar.pengar).toBe(0);
-    expect(betyg.medBastaInstallningar.summa).toBe(1);
+    expect(betyg.medBastaInstallningar.summa).toBe(0);
   });
 });
