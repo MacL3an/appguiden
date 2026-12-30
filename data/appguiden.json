@@ -1017,16 +1017,16 @@
         "somInstallerad": {
           "pengar": 2,
           "dragningskraft": 2,
-          "exponering": 2,
-          "summa": 6,
+          "exponering": 1,
+          "summa": 5,
           "niva": "orange"
         },
         "medBastaInstallningar": {
           "pengar": 2,
           "dragningskraft": 2,
-          "exponering": 1,
-          "summa": 5,
-          "niva": "orange"
+          "exponering": 0,
+          "summa": 4,
+          "niva": "gul"
         }
       },
       "detaljer": {
@@ -1035,9 +1035,9 @@
         "motivering": {
           "pengar": "Medlemskapet är en rimlig affärsmodell, men spelet säljer också Star Coins. EU:s konsumentmyndigheter kritiserade 2025 bland annat köpuppmaningar riktade till barn och otydlig information om valutan. Engångsbetalningen tar inte bort köpen.",
           "dragningskraft": "Dagliga uppdrag, säsonger och hästar som bara säljs en kort tid lockar barnet tillbaka.",
-          "exponering": "Barnet kan chatta med okända. Chatten är bara text, och den filtreras och övervakas. En förälder kan be kundtjänst att stänga av den, men barnet möter fortfarande andra spelare."
+          "exponering": "Barnet kan chatta med okända, men chatten är bara text och den filtreras och övervakas. Vi bedömer därför chatten som en liten risk. En förälder kan be kundtjänst att stänga av den; då blir exponeringen 0 poäng, även om barnet fortfarande möter andra spelare."
         },
-        "sammanfattning": "Ett fint hästspel i grunden, men med ständiga erbjudanden om nya hästar och kläder. Star Stable är orange även när chatten är avstängd.",
+        "sammanfattning": "Ett fint hästspel i grunden, men med ständiga erbjudanden om nya hästar och kläder. Star Stable är orange som installerat och gult när chatten är avstängd.",
         "gorSaHar": [
           "Skapa kontot tillsammans, med barnets riktiga ålder och din e-postadress.",
           "Be kundtjänst att stänga av chatten.",

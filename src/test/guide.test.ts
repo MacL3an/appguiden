@@ -54,3 +54,15 @@ describe("uppdaterad betalmodell", () => {
     expect(betyg.medBastaInstallningar.summa).toBe(0);
   });
 });
+
+describe("Star Stables chattbedömning", () => {
+  it("ger liten exponering från start och ingen när chatten är avstängd", () => {
+    const betyg = app("star-stable").betyg;
+    expect(betyg.somInstallerad).toEqual({
+      pengar: 2, dragningskraft: 2, exponering: 1, summa: 5, niva: "orange",
+    });
+    expect(betyg.medBastaInstallningar).toEqual({
+      pengar: 2, dragningskraft: 2, exponering: 0, summa: 4, niva: "gul",
+    });
+  });
+});
