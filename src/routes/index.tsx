@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Search } from "lucide-react";
 
+import { FragaOmApp } from "@/components/fraga-om-app";
 import { LevelBadge, PreliminartBadge } from "@/components/level";
 import { Input } from "@/components/ui/input";
 import type { App } from "@/data/types";
@@ -127,6 +128,8 @@ function Index() {
           </div>
         )}
       </section>
+
+      <FragaOmApp />
     </div>
   );
 }

@@ -33,3 +33,5 @@ use the editor.
 - All visitor-facing content comes from `data/appguiden.json`; never invent copy beyond UI labels. Why: the owner requires the file as the single data source.
 - `src/data/appguiden.generated.ts` is built by `bun scripts/build-data.mjs`, which strips internal review fields; re-run it after changing the JSON and never import the raw JSON in app code. Why: internal notes must not reach the browser bundle.
 - Level colours come from `regelverk.nivaer[].farg` via the `--level` CSS variable and the `level-*` utilities, always with the level name in text.
+- AI assessments of unlisted apps go through `src/lib/bedomning.*`: the model returns only scores and short texts in a strict schema, and `beraknaBetyg` derives sum and colour from `regelverk`. Why: the colour must follow the owner's rules, not the model.
+- The per-IP daily question limit is counted atomically in the database (`register_question`, service role only), never in server memory. Why: server instances share no memory.
